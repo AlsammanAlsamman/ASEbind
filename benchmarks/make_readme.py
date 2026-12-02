@@ -14,6 +14,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/AlsammanAlsamman/ASEbind"
+RAW = "https://raw.githubusercontent.com/AlsammanAlsamman/ASEbind/main"  # images: absolute, so PyPI shows them too
+BLOB = f"{REPO}/blob/main"
 MODEL = "asebind+oth"  # the released model (v2)
 SPLITS = {"by_snp": "unseen SNPs", "by_chrom": "unseen chromosomes", "by_tf": "unseen TFs"}
 
@@ -61,7 +63,7 @@ def main() -> None:
         for s in SPLITS
     ]
     text = f"""<p align="center">
-  <img src="docs/assets/asebind_logo_rounded.png" alt="ASEbind" width="280">
+  <img src="{RAW}/docs/assets/asebind_logo_rounded.png" alt="ASEbind" width="280">
 </p>
 
 <p align="center">
@@ -73,7 +75,8 @@ def main() -> None:
 <p align="center">
   <img src="https://img.shields.io/badge/python-%E2%89%A53.10-2a78d6" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/licence-MIT-d9d8d3" alt="MIT licence">
-  <img src="https://img.shields.io/badge/version-0.1.0-2a78d6" alt="version 0.1.0">
+  <a href="https://pypi.org/project/asebind/">
+    <img src="https://img.shields.io/pypi/v/asebind?color=2a78d6" alt="PyPI"></a>
   <img src="https://img.shields.io/badge/TFs-{n_tf}-e34948" alt="{n_tf} TFs">
 </p>
 
@@ -94,7 +97,7 @@ def main() -> None:
 ## How it works
 
 <p align="center">
-  <img src="docs/assets/how_it_works.svg" alt="How ASEbind works" width="100%">
+  <img src="{RAW}/docs/assets/how_it_works.svg" alt="How ASEbind works" width="100%">
 </p>
 
 Steps 1-6 run on your variants. The model in step 5 was trained once on measured allele-specific
@@ -103,9 +106,12 @@ binding and tested on SNPs, chromosomes and TFs it had not seen.
 ## Quick start
 
 ```bash
-git clone {REPO}.git && cd ASEbind
-pip install -e .
+pip install asebind
 asebind fetch asebind_model hocomoco_v12 jaspar2024 hg19     # model, motifs and genome (~1 GB, once)
+asebind predict my_variants.vcf --out results                # P(gain/loss/none) per variant x TF
+
+# the worked example below needs the repository's example files
+git clone {REPO}.git && cd ASEbind
 asebind --config examples/quickstart/asebind.yaml predict    # -> results/quickstart/
 ```
 
@@ -115,7 +121,7 @@ Five well-studied regulatory SNPs, scored with no tuning (`examples/quickstart/e
 |---|---|---|---|
 {chr(10).join(example_rows())}
 
-A step-by-step guide with the output explained is in **[docs/ASEbind_tutorial.pdf](docs/ASEbind_tutorial.pdf)**.
+A step-by-step guide with the output explained is in **[docs/ASEbind_tutorial.pdf]({BLOB}/docs/ASEbind_tutorial.pdf)**.
 
 ## How accurate is it
 
@@ -144,10 +150,10 @@ Tested genome-wide and reported as found (`benchmarks/validation_v1/`):
 
 | | |
 |---|---|
-| [Tutorial (PDF)](docs/ASEbind_tutorial.pdf) | install, predict, read the output, ASE test |
-| [docs/CONFIG.md](docs/CONFIG.md) | configuration: YAML, command line, environment, HPC modules |
-| [benchmarks/PHASE3_REPORT.md](benchmarks/PHASE3_REPORT.md) | the model on ADASTRA, every split |
-| [scripts/hpc/](scripts/hpc/README.md) | retrain or re-run the validations on a SLURM cluster |
+| [Tutorial (PDF)]({BLOB}/docs/ASEbind_tutorial.pdf) | install, predict, read the output, ASE test |
+| [docs/CONFIG.md]({BLOB}/docs/CONFIG.md) | configuration: YAML, command line, environment, HPC modules |
+| [benchmarks/PHASE3_REPORT.md]({BLOB}/benchmarks/PHASE3_REPORT.md) | the model on ADASTRA, every split |
+| [scripts/hpc/]({BLOB}/scripts/hpc/README.md) | retrain or re-run the validations on a SLURM cluster |
 
 **Licence:** MIT. The model was trained on ADASTRA, HOCOMOCO v12, JASPAR 2024 and CIS-BP data; please cite those
 resources too.

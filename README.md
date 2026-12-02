@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/asebind_logo_rounded.png" alt="ASEbind" width="280">
+  <img src="https://raw.githubusercontent.com/AlsammanAlsamman/ASEbind/main/docs/assets/asebind_logo_rounded.png" alt="ASEbind" width="280">
 </p>
 
 <p align="center">
@@ -11,7 +11,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/python-%E2%89%A53.10-2a78d6" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/licence-MIT-d9d8d3" alt="MIT licence">
-  <img src="https://img.shields.io/badge/version-0.1.0-2a78d6" alt="version 0.1.0">
+  <a href="https://pypi.org/project/asebind/">
+    <img src="https://img.shields.io/pypi/v/asebind?color=2a78d6" alt="PyPI"></a>
   <img src="https://img.shields.io/badge/TFs-275-e34948" alt="275 TFs">
 </p>
 
@@ -32,7 +33,7 @@
 ## How it works
 
 <p align="center">
-  <img src="docs/assets/how_it_works.svg" alt="How ASEbind works" width="100%">
+  <img src="https://raw.githubusercontent.com/AlsammanAlsamman/ASEbind/main/docs/assets/how_it_works.svg" alt="How ASEbind works" width="100%">
 </p>
 
 Steps 1-6 run on your variants. The model in step 5 was trained once on measured allele-specific
@@ -41,9 +42,12 @@ binding and tested on SNPs, chromosomes and TFs it had not seen.
 ## Quick start
 
 ```bash
-git clone https://github.com/AlsammanAlsamman/ASEbind.git && cd ASEbind
-pip install -e .
+pip install asebind
 asebind fetch asebind_model hocomoco_v12 jaspar2024 hg19     # model, motifs and genome (~1 GB, once)
+asebind predict my_variants.vcf --out results                # P(gain/loss/none) per variant x TF
+
+# the worked example below needs the repository's example files
+git clone https://github.com/AlsammanAlsamman/ASEbind.git && cd ASEbind
 asebind --config examples/quickstart/asebind.yaml predict    # -> results/quickstart/
 ```
 
@@ -57,7 +61,7 @@ Five well-studied regulatory SNPs, scored with no tuning (`examples/quickstart/e
 | `rs4784227` | TOX3 | the T allele increases FOXA1 binding (Cowper-Sal-lari et al. 2012) | MAFG gained (0.51) |
 | `rs10993994` | MSMB | the T allele lowers promoter activity and CREB binding (Lou et al. 2009) | CREB1 lost (0.76), ATF1 lost (0.63), CREM lost (0.53) |
 
-A step-by-step guide with the output explained is in **[docs/ASEbind_tutorial.pdf](docs/ASEbind_tutorial.pdf)**.
+A step-by-step guide with the output explained is in **[docs/ASEbind_tutorial.pdf](https://github.com/AlsammanAlsamman/ASEbind/blob/main/docs/ASEbind_tutorial.pdf)**.
 
 ## How accurate is it
 
@@ -88,10 +92,10 @@ Tested genome-wide and reported as found (`benchmarks/validation_v1/`):
 
 | | |
 |---|---|
-| [Tutorial (PDF)](docs/ASEbind_tutorial.pdf) | install, predict, read the output, ASE test |
-| [docs/CONFIG.md](docs/CONFIG.md) | configuration: YAML, command line, environment, HPC modules |
-| [benchmarks/PHASE3_REPORT.md](benchmarks/PHASE3_REPORT.md) | the model on ADASTRA, every split |
-| [scripts/hpc/](scripts/hpc/README.md) | retrain or re-run the validations on a SLURM cluster |
+| [Tutorial (PDF)](https://github.com/AlsammanAlsamman/ASEbind/blob/main/docs/ASEbind_tutorial.pdf) | install, predict, read the output, ASE test |
+| [docs/CONFIG.md](https://github.com/AlsammanAlsamman/ASEbind/blob/main/docs/CONFIG.md) | configuration: YAML, command line, environment, HPC modules |
+| [benchmarks/PHASE3_REPORT.md](https://github.com/AlsammanAlsamman/ASEbind/blob/main/benchmarks/PHASE3_REPORT.md) | the model on ADASTRA, every split |
+| [scripts/hpc/](https://github.com/AlsammanAlsamman/ASEbind/blob/main/scripts/hpc/README.md) | retrain or re-run the validations on a SLURM cluster |
 
 **Licence:** MIT. The model was trained on ADASTRA, HOCOMOCO v12, JASPAR 2024 and CIS-BP data; please cite those
 resources too.

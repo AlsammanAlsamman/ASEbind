@@ -16,7 +16,6 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
-    "License :: OSI Approved :: MIT License",
     "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
 dependencies = [
@@ -29,6 +28,12 @@ dependencies = [
     "openpyxl>=3.1",
     "joblib>=1.2",
 ]
+
+[project.urls]
+Homepage = "https://github.com/AlsammanAlsamman/ASEbind"
+Repository = "https://github.com/AlsammanAlsamman/ASEbind"
+Documentation = "https://github.com/AlsammanAlsamman/ASEbind/blob/main/docs/ASEbind_tutorial.pdf"
+Issues = "https://github.com/AlsammanAlsamman/ASEbind/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4", "ruff>=0.4"]
@@ -43,6 +48,10 @@ path = "src/asebind/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/asebind"]
+
+# explicit list: the working folder holds local-only files (.git/info/exclude) that hatchling would not skip
+[tool.hatch.build.targets.sdist]
+only-include = ["src/asebind", "tests", "README.md", "LICENSE", "pyproject.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

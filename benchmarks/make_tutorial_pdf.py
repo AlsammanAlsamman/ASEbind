@@ -192,11 +192,12 @@ def main() -> None:
     st.append(
         code(
             """
-git clone https://github.com/AlsammanAlsamman/ASEbind.git
-cd ASEbind
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\\Scripts\\activate
-pip install -e .
+pip install asebind
 asebind doctor            # checks Python, packages, folders and external tools
+
+# the example files used below come with the repository
+git clone https://github.com/AlsammanAlsamman/ASEbind.git && cd ASEbind
 """
         )
     )
