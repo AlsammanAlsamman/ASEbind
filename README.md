@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/asebind_logo.png" alt="ASEbind" width="260">
+  <img src="docs/assets/asebind_logo_rounded.png" alt="ASEbind" width="280">
 </p>
 
 <p align="center">
@@ -31,17 +31,12 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[VCF / TSV variants] --> B[allele and build check<br>against the genome]
-  B --> C[51-bp window<br>for both alleles]
-  C --> D[motif scan<br>HOCOMOCO v12 + JASPAR 2024]
-  C --> E[PBM 8-mer E-scores<br>CIS-BP, optional]
-  C --> F[other TFs' motifs<br>in the window]
-  D & E & F --> G[antisymmetric<br>gradient boosting]
-  G --> H[isotonic calibration]
-  H --> I[P gain / loss / none<br>TSV + xlsx]
-```
+<p align="center">
+  <img src="docs/assets/how_it_works.svg" alt="How ASEbind works" width="100%">
+</p>
+
+Steps 1-6 run on your variants. The model in step 5 was trained once on measured allele-specific
+binding and tested on SNPs, chromosomes and TFs it had not seen.
 
 ## Quick start
 
@@ -96,11 +91,7 @@ Tested genome-wide and reported as found (`benchmarks/validation_v1/`):
 | [Tutorial (PDF)](docs/ASEbind_tutorial.pdf) | install, predict, read the output, ASE test |
 | [docs/CONFIG.md](docs/CONFIG.md) | configuration: YAML, command line, environment, HPC modules |
 | [benchmarks/PHASE3_REPORT.md](benchmarks/PHASE3_REPORT.md) | the model on ADASTRA, every split |
-| [benchmarks/REPORT.md](benchmarks/REPORT.md) | re-test of SNPeBoT-style models on SNPeBoT's own data |
 | [scripts/hpc/](scripts/hpc/README.md) | retrain or re-run the validations on a SLURM cluster |
-
-ASEbind is written from scratch. It started from a re-test of
-[SNPeBoT](https://github.com/structuralbioinformatics/SNPeBoT), but contains none of its code, model or data.
 
 **Licence:** MIT. The model was trained on ADASTRA, HOCOMOCO v12, JASPAR 2024 and CIS-BP data; please cite those
 resources too.
