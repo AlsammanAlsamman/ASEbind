@@ -1,0 +1,11 @@
+# ASEbind quick start: five well-studied regulatory SNPs (GRCh37).
+# P(gain) = the allele in the "effect" column gains binding.
+input:
+  kind: vcf            # VCF, or TSV: chrom pos ref alt (+ id, + effect allele)
+  path: examples/quickstart/variants_hg19.tsv
+  build: GRCh37
+  risk_allele_column: effect
+tfs:
+  include: all
+output:
+  dir: results/quickstart

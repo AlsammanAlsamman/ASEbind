@@ -1,0 +1,56 @@
+# ASEbind example configuration (design draft, 2026-11-30). Command-line options override every value here.
+# Example on the cluster:  asebind predict --config asebind.yaml --input snps.vcf --set executor.kind=slurm
+
+input:
+  kind: vcf                  # vcf | rsid | gwas | sequences
+  path: inputs/credible_set.vcf
+  risk_allele_column: null   # for kind: gwas (effect/risk allele)
+  build: GRCh37              # checked against known positions
+  window: 51                 # bp, variant in the centre
+
+tfs:
+  include: all               # all | list of HGNC symbols | file
+  exclude: []
+  group_by_motif: true       # collapse TFs sharing a motif (I-8)
+  pwm_only_tier: true        # score TFs without PBM data from PWMs, labelled as lower evidence (I-18)
+
+model:
+  name: asebind-v1           # or snpebot-benchmark (runs the user's own SNPeBoT clone, see benchmark)
+  path: null                 # trained model; default <resources dir>/models/<name>/model.joblib
+  both_orders: true         # antisymmetric scoring (I-12)
+  calibrated: true
+  min_motif_p: 0.01
+
+context:                     # optional (I-17)
+  cell_type: null            # e.g. LCL
+  chromatin_bed: null
+
+ase:                         # allele-specific expression comparison (I-21, I-22)
+  counts: null               # per-sample phased allele counts TSV, or
+  reads: null                # BAM/FASTQ list for k-mer counting
+  genotypes: null            # phased VCF
+  min_depth: 10
+  model: beta_binomial
+
+benchmark:
+  snpebot_dir: null          # path to the user's own SNPeBoT clone (never bundled)
+
+tools:
+  fimo:     {path: null, module: meme/5.1.1, conda_env: null}
+  bedtools: {path: null, module: null,       conda_env: null}
+  samtools: {path: null, module: null,       conda_env: null}
+
+executor:
+  kind: local                # local | slurm
+  workers: 4
+  slurm: {time: "02:00:00", mem: 8G, cpus: 4, array_chunk: 20, partition: null, account: null, extra: []}
+
+resources:
+  dir: ~/.cache/asebind      # on HPC: a scratch path (home quota)
+  cisbp_release: "3.10"
+tmp_dir: null
+
+output:
+  dir: results
+  formats: [tsv, xlsx]
+  plots: true

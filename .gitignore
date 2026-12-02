@@ -14,10 +14,10 @@ htmlcov/
 # Never commit data, resources, models or secrets
 .env
 *.env
-data/
-resources/
-results/
-work/
+/data/
+/resources/
+/results/
+/work/
 *.keras
 *.h5
 *.pickle
@@ -34,7 +34,7 @@ work/
 *.fasta
 *.fai
 Escores*.txt
-asebind.yaml
+/asebind.yaml
 
 # Local tool state
 .sciweave/objects/
