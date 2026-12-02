@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Never commit data, resources, models or secrets
+.env
+*.env
+data/
+resources/
+results/
+work/
+*.keras
+*.h5
+*.pickle
+*.pkl
+*.tar.gz
+*.bam
+*.bai
+*.cram
+*.fastq*
+*.fq*
+*.vcf.gz
+*.fa
+*.fa.gz
+*.fasta
+*.fai
+Escores*.txt
+asebind.yaml
+
+# Local tool state
+.sciweave/objects/
+brainny-out/

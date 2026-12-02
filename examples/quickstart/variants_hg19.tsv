@@ -1,0 +1,6 @@
+id	chrom	pos	ref	alt	effect	note
+rs12740374	chr1	109817590	G	T	T	SORT1 (LDL cholesterol): the T allele creates a C/EBP site (Musunuru et al. 2010)
+rs6983267	chr8	128413305	G	T	G	MYC 8q24 (colorectal cancer): the G allele binds TCF7L2 more strongly (Pomerantz et al. 2009)
+rs1421085	chr16	53800954	T	C	C	FTO (obesity): the C allele disrupts an ARID5B motif (Claussnitzer et al. 2015)
+rs4784227	chr16	52599188	C	T	T	TOX3 (breast cancer): the T allele increases FOXA1 binding (Cowper-Sal-lari et al. 2012)
+rs10993994	chr10	51549496	T	C	T	MSMB (prostate cancer): the T allele lowers promoter activity and CREB binding (Lou et al. 2009)

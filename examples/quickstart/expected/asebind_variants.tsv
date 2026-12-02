@@ -1,0 +1,6 @@
+id	chrom	pos	ref	alt	risk_allele	given_ref	given_alt	genome_ref	allele_check	strand_ambiguous	direction
+rs12740374	chr1	109817590	G	T	T	G	T	G	ok	False	risk_vs_other
+rs6983267	chr8	128413305	G	T	G	G	T	G	ok	False	risk_is_ref
+rs1421085	chr16	53800954	T	C	C	T	C	T	ok	False	risk_vs_other
+rs4784227	chr16	52599188	C	T	T	C	T	C	ok	False	risk_vs_other
+rs10993994	chr10	51549496	T	C	T	T	C	T	ok	False	risk_is_ref

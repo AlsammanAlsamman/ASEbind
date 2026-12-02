@@ -1,0 +1,14 @@
+test	metric	value	n
+single variant: emVar vs other active variants	AUC of ASEbind score	0.542655	1135
+single variant: emVar vs other active variants	average precision (base rate 0.456)	0.506243	1135
+fine-mapping, held-out chromosomes	top1: flat prior	0.545455	121
+fine-mapping, held-out chromosomes	top1: ASEbind prior	0.53719	121
+fine-mapping, held-out chromosomes	recall_top3: flat prior	0.525316	121
+fine-mapping, held-out chromosomes	recall_top3: ASEbind prior	0.53481	121
+fine-mapping, held-out chromosomes	mean_pip_true: flat prior	0.202841	121
+fine-mapping, held-out chromosomes	mean_pip_true: ASEbind prior	0.204755	121
+fine-mapping, held-out chromosomes	auprc: flat prior	0.520304	121
+fine-mapping, held-out chromosomes	auprc: ASEbind prior	0.517712	121
+fine-mapping, held-out chromosomes	auprc: ASEbind - flat (95% CI -0.0285 to 0.0199)	-0.00259237	121
+fine-mapping, held-out chromosomes	top1: ASEbind - flat (95% CI -0.0909 to 0.0744)	-0.00826446	121
+fine-mapping	median lam chosen (leave-one-chromosome-out)	8	22

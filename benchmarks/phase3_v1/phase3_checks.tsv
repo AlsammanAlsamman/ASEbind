@@ -1,0 +1,13 @@
+check	what	value	n
+adastra_motif	spearman d_lp vs ADASTRA delta -log10 p	0.8452	584242
+adastra_motif	sign agreement where |ADASTRA delta| >= 1	0.9813	29338
+asb_concordance	sign agrees with ASB direction, |delta| >= 1: ours (d_lp)	0.8109	14941
+asb_concordance	sign agrees with ASB direction, |delta| >= 1: ADASTRA annotation	0.7905	14671
+snpebot_features	rows with our motif and matching hg19 ref	0.6201	11293
+snpebot_features	spearman lp_ref vs their -log10 p_ref	0.2524	11293
+snpebot_features	spearman lp_alt vs their -log10 p_alt	0.2327	11293
+snpebot_features	spearman d_lp vs their delta	0.4155	11293
+snpebot_model	gain-vs-loss AUC, all	0.5138	2297
+snpebot_model	gain-vs-loss AUC, best -log10 p <2	0.494	1265
+snpebot_model	gain-vs-loss AUC, best -log10 p 2-3	0.5041	839
+snpebot_model	gain-vs-loss AUC, best -log10 p 3-4	0.616	165

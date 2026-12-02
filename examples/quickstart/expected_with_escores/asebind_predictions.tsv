@@ -1,0 +1,1376 @@
+id	chrom	pos	ref	alt	base_allele	effect_allele	direction	allele_check	strand_ambiguous	tf	tier	p_gained	p_lost	p_none	call	motif_lp_base	motif_lp_effect	d_lp	lp_best	escore_base	escore_effect
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CREB1	pbm+pwm	0.008784	0.9177	0.07352	lost	4.37	3.009	-1.361	4.37	0.4866	0.3096
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ATF1	pbm+pwm	0.00861	0.8996	0.09182	lost	4.397	3.081	-1.316	4.397	0.4846	0.3215
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	XBP1	pbm+pwm	0.04636	0.6153	0.3383	lost	3.627	2.168	-1.46	3.627	0.4507	0.4355
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ESRRA	pbm+pwm	0.04615	0.5693	0.3845	lost	2.837	1.741	-1.096	2.837	0.4324	0.2932
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CREM	pwm	0.06134	0.5257	0.4129	lost	4.057	2.621	-1.436	4.057		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOS	pwm	0.1084	0.4005	0.4911	none	4.025	2.96	-1.065	4.025		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GMEB1	pbm+pwm	0.08071	0.4264	0.4929	none	2.946	1.81	-1.136	2.946	0.4702	0.07788
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ATF7	pwm	0.1115	0.3406	0.5479	none	3.386	3.028	-0.3574	3.386		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ATF2	pwm	0.2334	0.2097	0.5568	none	3.631	3.433	-0.1985	3.631		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	JUNB	pwm	0.1293	0.2671	0.6037	none	3.609	2.534	-1.075	3.609		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ATF3	pwm	0.1164	0.2581	0.6256	none	3.583	2.893	-0.6903	3.583		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	LEF1	pbm+pwm	0.2693	0.1037	0.627	none	1.892	2.831	0.9385	2.831	-0.00634	0.3455
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NR2C1	pwm	0.1089	0.26	0.6312	none	2.952	2.094	-0.8581	2.952		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF534	pwm	0.1483	0.2156	0.6361	none	3.867	3.745	-0.1221	3.867		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PKNOX1	pbm+pwm	0.09891	0.2571	0.644	none	3.129	2.848	-0.2807	3.129	0.459	0.3777
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NR1H3	pwm	0.1089	0.2449	0.6462	none	2.81	1.643	-1.167	2.81		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RXRA	pbm+pwm	0.1201	0.2287	0.6512	none	3.048	2.501	-0.547	3.048	0.1287	0.1544
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RUNX2	pwm	0.1736	0.1705	0.6559	none	3.997	4.069	0.07217	4.069		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	BCL6	pbm+pwm	0.1166	0.222	0.6614	none	2.813	1.966	-0.8477	2.813	0.2156	0.2174
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TAL1	pwm	0.1346	0.1938	0.6716	none	3.489	3.172	-0.3174	3.489		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	JUND	pbm+pwm	0.1287	0.196	0.6753	none	2.727	2.327	-0.3993	2.727	0.2688	0.1602
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF660	pwm	0.196	0.1287	0.6753	none	1.915	2.744	0.8286	2.744		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXP1	pwm	0.1275	0.1918	0.6807	none	0.8874	1.62	0.7322	1.62		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	YY1	pwm	0.1628	0.1554	0.6819	none	2.304	2.62	0.316	2.62		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SATB1	pwm	0.1602	0.1577	0.6821	none	2.294	2.885	0.5914	2.885		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MAZ	pwm	0.1252	0.1897	0.6851	none	1.071	0.8346	-0.2361	1.071		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SP1	pwm	0.1252	0.1897	0.6851	none	1.176	0.8694	-0.3067	1.176		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	IRF2	pwm	0.173	0.1413	0.6857	none	2.219	2.611	0.3923	2.611		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TP53	pwm	0.1678	0.1447	0.6875	none	1.958	2.775	0.8167	2.775		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF146	pwm	0.1562	0.1562	0.6876	none	2.094	2.464	0.3702	2.464		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	VDR	pwm	0.1209	0.1909	0.6882	none	2.336	1.619	-0.7171	2.336		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RARA	pbm+pwm	0.1283	0.1832	0.6885	none	2.613	2.17	-0.4427	2.613	0.2754	0.2078
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NR2F1	pwm	0.1211	0.1893	0.6897	none	2.356	2.131	-0.2253	2.356		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ATF4	pwm	0.1346	0.1754	0.6901	none	2.871	2.538	-0.3329	2.871		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GATA3	pbm+pwm	0.1416	0.1677	0.6907	none	1.141	1.536	0.3949	1.536	-0.01642	0.2401
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RELA	pwm	0.1373	0.1716	0.6911	none	0.9023	1.199	0.2966	1.199		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	YBX1	pwm	0.1166	0.192	0.6914	none	1.215	1.973	0.7578	1.973		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MYOD1	pwm	0.1265	0.1818	0.6917	none	1.052	1.482	0.4293	1.482		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	IKZF2	pwm	0.1264	0.1818	0.6917	none	1.959	1.522	-0.4367	1.959		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF9	pwm	0.1264	0.1818	0.6917	none	1.239	0.937	-0.3021	1.239		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NR2C2	pwm	0.1263	0.1816	0.6922	none	2.473	2.06	-0.4135	2.473		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MZF1	pwm	0.1376	0.1692	0.6932	none	1.058	1.542	0.4841	1.542		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PBX2	pwm	0.1376	0.1692	0.6932	none	2.853	2.677	-0.1761	2.853		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PBX3	pwm	0.1376	0.1692	0.6932	none	2.731	2.542	-0.1885	2.731		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SP3	pwm	0.1376	0.1692	0.6932	none	2.487	2.252	-0.2353	2.487		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF184	pwm	0.1376	0.1692	0.6932	none	1.562	1.756	0.1944	1.756		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFIC	pwm	0.1372	0.1693	0.6935	none	0.934	1.303	0.3694	1.303		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	OLIG2	pwm	0.1372	0.1693	0.6935	none	1.164	2.029	0.8648	2.029		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SMAD2	pwm	0.1372	0.1693	0.6935	none	0.9939	1.285	0.2915	1.285		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF444	pwm	0.1337	0.1721	0.6942	none	1.176	1.231	0.05497	1.231		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	EBF1	pwm	0.138	0.1667	0.6953	none	2.124	2.014	-0.1106	2.124		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZFP69B	pwm	0.138	0.1667	0.6953	none	1.604	1.583	-0.02022	1.604		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ARNT	pwm	0.1281	0.1758	0.6961	none	2.168	1.356	-0.8128	2.168		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	JUN	pbm+pwm	0.1281	0.1758	0.6961	none	2.666	2.245	-0.4206	2.666	0.2212	0.281
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZSCAN21	pwm	0.1222	0.1814	0.6964	none	1.116	1.369	0.2539	1.369		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXA3	pwm	0.1467	0.1569	0.6964	none	2.459	2.301	-0.1579	2.459		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PRDM9	pwm	0.1308	0.1726	0.6965	none	1.182	1.335	0.1527	1.335		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TFAP4	pwm	0.1274	0.1759	0.6967	none	0.8744	1.409	0.5347	1.409		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RELB	pwm	0.1155	0.1877	0.6968	none	0.6341	0.949	0.315	0.949		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZSCAN5C	pwm	0.1283	0.1749	0.6969	none	1.21	0.9862	-0.2243	1.21		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF8	pwm	0.1283	0.1749	0.6969	none	1.038	0.8888	-0.149	1.038		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF384	pwm	0.1217	0.1811	0.6972	none	0.8488	0.795	-0.05387	0.8488		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SMAD5	pwm	0.1371	0.1657	0.6972	none	1.873	1.676	-0.1961	1.873		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NKX2-1	pwm	0.1368	0.1658	0.6975	none	0.9542	1.257	0.3024	1.257		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MEIS2	pwm	0.1491	0.1535	0.6975	none	2.299	2.78	0.481	2.78		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GRHL2	pwm	0.1332	0.1688	0.698	none	1.086	1.457	0.3704	1.457		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFYC	pwm	0.1444	0.1574	0.6983	none	2.532	2.331	-0.2015	2.532		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PAX8	pwm	0.1444	0.1574	0.6983	none	1.664	1.712	0.04815	1.712		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TEAD4	pwm	0.1444	0.1574	0.6983	none	2.748	2.66	-0.08853	2.748		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FEZF1	pwm	0.1285	0.1731	0.6984	none	0.9375	1.283	0.3457	1.283		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GATA1	pwm	0.1285	0.1731	0.6984	none	1.419	1.489	0.06961	1.489		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RXRB	pwm	0.1285	0.1731	0.6984	none	2.392	2.111	-0.2811	2.392		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZEB2	pwm	0.1285	0.1731	0.6984	none	1.256	1.045	-0.2116	1.256		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PGR	pwm	0.1267	0.1739	0.6995	none	1.554	0.9987	-0.5558	1.554		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SCRT1	pwm	0.1267	0.1739	0.6995	none	0.9232	1.545	0.6217	1.545		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SOX13	pbm+pwm	0.1416	0.1587	0.6997	none	2.209	2.017	-0.1915	2.209	0.129	0.2798
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF24	pwm	0.1425	0.1574	0.7001	none	2.145	2.185	0.04037	2.185		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MAF	pwm	0.1201	0.1797	0.7001	none	1.718	1.92	0.2014	1.92		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TBP	pbm+pwm	0.1201	0.1797	0.7001	none	0.8767	0.9476	0.07092	0.9476	0.03571	0.1243
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HES1	pwm	0.1414	0.1584	0.7001	none	1.717	1.842	0.1253	1.842		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TBX21	pwm	0.1414	0.1584	0.7001	none	1.093	1.712	0.6185	1.712		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB6	pwm	0.1336	0.1663	0.7001	none	1.638	1.474	-0.1639	1.638		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF574	pwm	0.1304	0.1694	0.7002	none	1.209	1.234	0.0253	1.234		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF407	pwm	0.1277	0.172	0.7002	none	1.527	1.252	-0.2751	1.527		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TBX5	pwm	0.1303	0.1693	0.7004	none	1.197	1.779	0.5819	1.779		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TEAD1	pwm	0.1418	0.1578	0.7004	none	2.618	2.267	-0.3512	2.618		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GATA6	pbm+pwm	0.1497	0.1497	0.7006	none	1.429	1.607	0.178	1.607	0.02174	0.2881
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CTCF	pwm	0.1333	0.166	0.7006	none	1.472	1.636	0.1633	1.636		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF341	pwm	0.1333	0.166	0.7006	none	1.113	1.295	0.1827	1.295		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	POU2F1	pbm+pwm	0.127	0.1722	0.7009	none	1.042	1.349	0.3074	1.349	0.2332	0.2559
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NANOG	pwm	0.1449	0.1542	0.7009	none	2.044	1.835	-0.2092	2.044		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GATA2	pwm	0.1269	0.1721	0.701	none	1.446	1.74	0.294	1.74		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MNT	pwm	0.1269	0.1721	0.701	none	1.85	1.158	-0.6913	1.85		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFIB	pwm	0.1294	0.1696	0.7011	none	0.891	1.381	0.4904	1.381		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NR2F6	pwm	0.1196	0.1793	0.7011	none	2.625	2.185	-0.4408	2.625		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MGA	pwm	0.138	0.1603	0.7017	none	1.122	1.543	0.4204	1.543		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HLF	pwm	0.1379	0.1603	0.7018	none	1.781	1.777	-0.004837	1.781		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF10	pwm	0.1379	0.1603	0.7018	none	2.331	2.21	-0.1207	2.331		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MYC	pwm	0.1379	0.1603	0.7018	none	1.484	1.609	0.1245	1.609		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NR3C1	pwm	0.1379	0.1603	0.7018	none	1.252	1.344	0.0926	1.344		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RUNX3	pwm	0.1379	0.1602	0.7018	none	1.895	2.093	0.198	2.093		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PATZ1	pwm	0.1327	0.1652	0.7021	none	1.276	1.187	-0.08925	1.276		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SOX2	pwm	0.1479	0.15	0.7021	none	2.646	3.049	0.4031	3.049		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF18	pwm	0.128	0.1698	0.7022	none	0.9906	1.167	0.1761	1.167		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CEBPG	pbm+pwm	0.1409	0.1568	0.7023	none	1.331	1.996	0.6657	1.996	0.1962	0.3054
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	IKZF3	pwm	0.1409	0.1568	0.7023	none	1.415	1.727	0.3119	1.727		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFE2	pwm	0.1409	0.1568	0.7023	none	2.159	2.645	0.4857	2.645		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB40	pwm	0.1409	0.1568	0.7023	none	2.201	2.179	-0.02215	2.201		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZIC2	pbm+pwm	0.1568	0.1408	0.7024	none	1.555	1.757	0.2028	1.757	0.2808	0.1147
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF664	pwm	0.1408	0.1568	0.7024	none	2.026	2.182	0.1566	2.182		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SOX6	pwm	0.1374	0.1601	0.7025	none	1.524	1.65	0.1265	1.65		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TCF21	pwm	0.1374	0.1601	0.7025	none	1.54	1.591	0.05093	1.591		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZSCAN29	pwm	0.1278	0.1695	0.7027	none	1.895	1.595	-0.3007	1.895		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GLIS1	pwm	0.1406	0.1565	0.7029	none	1.75	1.969	0.2193	1.969		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PRDM1	pwm	0.1406	0.1565	0.7029	none	1.763	1.78	0.01655	1.78		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MYCN	pwm	0.1305	0.1666	0.7029	none	1.323	1.163	-0.1602	1.323		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HINFP	pwm	0.1223	0.1743	0.7034	none	1.782	1.086	-0.6959	1.782		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	STAT1	pwm	0.141	0.1555	0.7034	none	2.085	2.064	-0.02017	2.085		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF189	pwm	0.141	0.1555	0.7034	none	2.233	2.043	-0.1903	2.233		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB26	pwm	0.1164	0.1796	0.704	none	1.37	1.699	0.3291	1.699		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF121	pwm	0.1367	0.1593	0.704	none	1.46	1.513	0.05244	1.513		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PPARG	pwm	0.1381	0.1578	0.7041	none	1.333	1.823	0.4902	1.823		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF76	pwm	0.1381	0.1578	0.7041	none	1.673	1.949	0.2762	1.949		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CUX1	pbm+pwm	0.1535	0.1423	0.7041	none	1.322	2.221	0.8994	2.221	0.2471	0.3379
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MXI1	pwm	0.1272	0.1687	0.7041	none	1.558	1.27	-0.2881	1.558		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TEAD3	pwm	0.1423	0.1535	0.7042	none	2.582	2.434	-0.1484	2.582		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MEF2D	pwm	0.1399	0.1558	0.7043	none	2.202	2.305	0.1026	2.305		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SCRT2	pwm	0.1162	0.1794	0.7044	none	1.008	1.172	0.1647	1.172		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TP63	pwm	0.1445	0.1503	0.7052	none	1.998	2.409	0.4111	2.409		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SOX5	pbm+pwm	0.1374	0.1571	0.7055	none	1.387	1.71	0.3224	1.71	0.08185	0.248
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF316	pwm	0.1374	0.1571	0.7055	none	1.408	1.474	0.06621	1.474		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF382	pwm	0.1374	0.1571	0.7055	none	1.467	1.687	0.2195	1.687		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF768	pwm	0.1374	0.1571	0.7055	none	2.06	1.984	-0.07565	2.06		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ASCL1	pwm	0.126	0.1682	0.7058	none	0.9433	1.284	0.3406	1.284		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFIA	pwm	0.1284	0.1654	0.7062	none	1.148	1.511	0.3636	1.511		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	IRF4	pbm+pwm	0.1276	0.1662	0.7062	none	1.916	2.122	0.2058	2.122	0.08984	0.1785
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ARID1A	pwm	0.1375	0.1562	0.7062	none	1.674	1.641	-0.03274	1.674		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TBX3	pwm	0.1375	0.1562	0.7062	none	1.452	1.861	0.4089	1.861		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF143	pwm	0.1375	0.1562	0.7062	none	1.804	1.72	-0.08407	1.804		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TFE3	pwm	0.1444	0.1492	0.7064	none	1.65	1.752	0.1015	1.752		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	E2F1	pwm	0.1257	0.1678	0.7065	none	1.6	1.14	-0.4594	1.6		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TFAP2A	pwm	0.1336	0.1599	0.7066	none	1.354	1.231	-0.1234	1.354		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF335	pwm	0.1336	0.1599	0.7066	none	2.029	1.853	-0.1758	2.029		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	EPAS1	pwm	0.1222	0.1711	0.7067	none	1.985	1.372	-0.6125	1.985		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXO1	pwm	0.1222	0.1711	0.7067	none	0.8407	1.602	0.7618	1.602		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	AR	pwm	0.1366	0.1566	0.7068	none	1.869	2.093	0.2236	2.093		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	USF1	pwm	0.1366	0.1566	0.7068	none	1.832	1.728	-0.1045	1.832		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ERF	pwm	0.1404	0.1527	0.7069	none	1.261	1.563	0.3025	1.563		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RBPJ	pwm	0.1404	0.1527	0.7069	none	1.725	1.758	0.03285	1.758		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	E2F6	pwm	0.1271	0.1656	0.7073	none	0.9495	0.7951	-0.1544	0.9495		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ESR2	pwm	0.1271	0.1656	0.7073	none	2.139	1.726	-0.413	2.139		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF17	pwm	0.1271	0.1656	0.7073	none	1.418	1.189	-0.2289	1.418		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MITF	pwm	0.1271	0.1656	0.7073	none	1.945	1.555	-0.3901	1.945		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MYBL2	pwm	0.1271	0.1656	0.7073	none	1.46	1.26	-0.2004	1.46		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFIL3	pwm	0.1271	0.1656	0.7073	none	2.117	1.735	-0.3823	2.117		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RFX5	pwm	0.1271	0.1656	0.7073	none	1.716	1.439	-0.2772	1.716		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF34	pwm	0.1271	0.1656	0.7073	none	1.771	1.396	-0.3744	1.771		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF623	pwm	0.1271	0.1656	0.7073	none	2.306	1.895	-0.4113	2.306		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	IKZF1	pwm	0.1327	0.16	0.7073	none	1.282	1.232	-0.04954	1.282		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	EBF3	pwm	0.1371	0.1557	0.7073	none	1.988	1.9	-0.0885	1.988		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	REST	pwm	0.1371	0.1557	0.7073	none	1.798	1.619	-0.1791	1.798		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	WT1	pbm+pwm	0.1371	0.1557	0.7073	none	1.986	1.909	-0.07713	1.986	0.1091	0.2642
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HIF1A	pwm	0.1219	0.1706	0.7074	none	2.115	1.331	-0.784	2.115		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HIF3A	pwm	0.1219	0.1706	0.7074	none	2.057	1.278	-0.7787	2.057		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SREBF2	pwm	0.1219	0.1706	0.7074	none	1.92	1.229	-0.6908	1.92		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SPI1	pwm	0.1367	0.1557	0.7076	none	1.242	1.473	0.2309	1.473		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZFP91	pwm	0.1367	0.1557	0.7076	none	1.652	1.543	-0.1083	1.652		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MIXL1	pwm	0.1331	0.1593	0.7076	none	1.911	1.599	-0.3123	1.911		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF585B	pwm	0.1331	0.1593	0.7076	none	1.992	1.667	-0.3243	1.992		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CDX2	pbm+pwm	0.1331	0.1593	0.7076	none	1.761	1.504	-0.2573	1.761	0.1976	0.2267
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	E4F1	pwm	0.1331	0.1593	0.7076	none	1.187	1.251	0.06406	1.251		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NEUROD1	pwm	0.1331	0.1593	0.7076	none	1.586	1.603	0.01669	1.603		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	USF2	pwm	0.1331	0.1593	0.7076	none	1.816	1.639	-0.1774	1.816		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF692	pwm	0.1331	0.1593	0.7076	none	0.9193	0.9977	0.07843	0.9977		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	DUX4	pwm	0.1437	0.1485	0.7079	none	1.931	2.038	0.1062	2.038		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ESR1	pwm	0.1264	0.1658	0.7079	none	2.022	1.613	-0.4088	2.022		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PBX1	pbm+pwm	0.1595	0.1322	0.7083	none	2.644	2.447	-0.1976	2.644	0.4324	0.4517
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MAFG	pwm	0.1373	0.1544	0.7083	none	1.482	1.928	0.4459	1.928		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TCF4	pwm	0.1322	0.1594	0.7084	none	1.341	1.483	0.1421	1.483		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB33	pwm	0.1261	0.1654	0.7086	none	1.045	1.17	0.1251	1.17		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB48	pwm	0.1261	0.1654	0.7086	none	1.134	1.006	-0.1283	1.134		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZFX	pwm	0.1261	0.1654	0.7086	none	1.065	0.9978	-0.0675	1.065		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ISL1	pwm	0.1369	0.1545	0.7086	none	1.924	1.693	-0.2307	1.924		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CEBPB	pbm+pwm	0.1706	0.1206	0.7088	none	1.257	2.042	0.7853	2.042	0.3323	0.4133
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFKB1	pwm	0.1206	0.1706	0.7088	none	0.7823	0.8502	0.06791	0.8502		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PHOX2B	pbm+pwm	0.1366	0.1541	0.7093	none	2.326	1.897	-0.4291	2.326	0.1588	0.2551
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	AHR	pwm	0.1334	0.1571	0.7094	none	1.403	1.256	-0.147	1.403		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TCF12	pwm	0.1334	0.1571	0.7094	none	0.7699	1.112	0.3425	1.112		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GLIS2	pbm+pwm	0.1649	0.1257	0.7095	none	2.199	2.438	0.2389	2.438	0.05566	0.1473
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MEF2B	pwm	0.1376	0.1525	0.7099	none	2.001	2.214	0.2126	2.214		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB17	pwm	0.1376	0.1525	0.7099	none	1.791	1.71	-0.08107	1.791		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB20	pwm	0.1376	0.1525	0.7099	none	1.766	1.736	-0.03026	1.766		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF148	pwm	0.1376	0.1525	0.7099	none	1.736	1.615	-0.1208	1.736		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PAX2	pwm	0.1302	0.1598	0.7099	none	1.45	1.551	0.1015	1.551		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF770	pwm	0.1302	0.1598	0.7099	none	1.587	1.522	-0.06504	1.587		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF282	pwm	0.1325	0.1573	0.7102	none	1.373	1.489	0.1161	1.489		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CEBPA	pbm+pwm	0.1336	0.1563	0.7102	none	1.163	1.95	0.7874	1.95	0.2137	0.2456
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF10	pwm	0.1336	0.1563	0.7102	none	1.719	2.007	0.2877	2.007		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CTCFL	pwm	0.1332	0.1559	0.7109	none	1.544	1.683	0.139	1.683		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SP2	pwm	0.1332	0.1559	0.7109	none	1.77	1.673	-0.0973	1.77		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SMAD4	pwm	0.1279	0.1603	0.7118	none	1.057	1.331	0.2746	1.331		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TWIST1	pwm	0.1279	0.1603	0.7118	none	1.563	1.609	0.04623	1.609		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF2	pwm	0.1279	0.1603	0.7118	none	1.8	1.448	-0.3513	1.8		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB2	pwm	0.1332	0.1544	0.7123	none	1.592	1.503	-0.08913	1.592		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF449	pwm	0.138	0.1496	0.7124	none	2.21	2.147	-0.06356	2.21		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXA1	pwm	0.1276	0.1599	0.7125	none	0.8718	1.373	0.5014	1.373		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SIX2	pbm+pwm	0.1404	0.1469	0.7127	none	1.451	1.928	0.4771	1.928	0.01268	0.1992
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ATOH1	pwm	0.1304	0.1564	0.7132	none	1.679	1.611	-0.06775	1.679		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SRF	pbm+pwm	0.1462	0.1405	0.7133	none	1.914	2.382	0.4679	2.382	0.2299	0.1118
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HOXB13	pbm+pwm	0.1266	0.1597	0.7136	none	1.516	1.495	-0.02083	1.516	0.1608	0.2164
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFATC3	pwm	0.1266	0.1597	0.7136	none	1.365	1.402	0.03667	1.402		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SNAI2	pbm+pwm	0.1301	0.1561	0.7137	none	0.9083	1.071	0.1626	1.071	0.01284	0.2299
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZFP64	pwm	0.1378	0.1484	0.7137	none	1.565	1.816	0.2511	1.816		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GATA4	pwm	0.1371	0.149	0.7139	none	1.618	1.504	-0.1148	1.618		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF11	pbm+pwm	0.1335	0.1525	0.714	none	2.084	1.643	-0.4411	2.084	0.2751	0.2927
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RUNX1	pwm	0.1335	0.1525	0.714	none	1.378	1.378	0	1.378		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SP7	pwm	0.128	0.1577	0.7144	none	1.767	1.858	0.09122	1.858		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TCF7	pbm+pwm	0.1577	0.128	0.7144	none	1.455	2.261	0.8058	2.261	0.2108	0.1484
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZEB1	pwm	0.1193	0.1661	0.7145	none	0.9589	1.087	0.1278	1.087		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ONECUT2	pwm	0.1277	0.1574	0.7149	none	1.896	2.405	0.5086	2.405		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB7A	pwm	0.1268	0.1573	0.7158	none	1.067	1.203	0.1358	1.203		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KMT2B	pwm	0.1205	0.1636	0.7159	none	1.72	1.151	-0.5689	1.72		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TFAP2C	pwm	0.1292	0.1549	0.7159	none	1.246	1.152	-0.09423	1.246		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FLI1	pbm+pwm	0.1277	0.1564	0.7159	none	1.282	1.511	0.2288	1.511	0.1057	0.1416
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KMT2A	pwm	0.1277	0.1564	0.7159	none	1.555	1.271	-0.2843	1.555		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	THRB	pwm	0.1277	0.1564	0.7159	none	2.38	2.353	-0.02647	2.38		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXK2	pwm	0.1196	0.1635	0.7169	none	1.077	1.371	0.294	1.371		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MAFK	pbm+pwm	0.1196	0.1635	0.7169	none	1.314	1.77	0.4556	1.77	0.08313	0.2104
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PRDM6	pwm	0.1162	0.1665	0.7173	none	0.748	0.7861	0.03811	0.7861		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	E2F8	pwm	0.1253	0.1554	0.7193	none	1.818	1.475	-0.343	1.818		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	BACH1	pwm	0.136	0.1444	0.7196	none	1.845	2.057	0.2119	2.057		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HNF4A	pbm+pwm	0.1251	0.1553	0.7196	none	1.5	1.485	-0.01434	1.5	0.1552	0.1611
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	TCF3	pbm+pwm	0.1254	0.1546	0.72	none	0.9284	1.284	0.3554	1.284	0.05576	0.2627
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NRF1	pwm	0.1289	0.151	0.7201	none	2.156	1.94	-0.2158	2.156		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	STAT3	pwm	0.1289	0.151	0.7202	none	1.304	1.242	-0.06193	1.304		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	GABPA	pbm+pwm	0.1253	0.1544	0.7203	none	1.335	1.335	0	1.335	0.1047	0.2164
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SIX4	pbm+pwm	0.1253	0.1544	0.7203	none	1.285	1.695	0.4094	1.695	0.02887	0.1267
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZSCAN4	pbm+pwm	0.1468	0.1323	0.7209	none	1.985	1.632	-0.353	1.985	0.04138	0.1985
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ELF3	pbm+pwm	0.1254	0.1532	0.7214	none	1.518	1.515	-0.003159	1.518	0.073	0.1342
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXM1	pbm+pwm	0.1254	0.1532	0.7214	none	0.7956	1.268	0.4724	1.268	0.1362	0.1765
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	OTX2	pbm+pwm	0.1203	0.1582	0.7215	none	1.143	1.098	-0.04441	1.143	-0.005699	0.09442
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SMAD3	pbm+pwm	0.1421	0.1364	0.7215	none	1.707	1.9	0.1931	1.9	0.4048	0.271
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB44	pwm	0.1392	0.1392	0.7217	none	2.24	2.193	-0.04718	2.24		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ETV1	pbm+pwm	0.139	0.139	0.722	none	1.646	1.612	-0.03362	1.646	0.1195	0.04843
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	VEZF1	pwm	0.1266	0.1514	0.722	none	1.4	1.228	-0.1728	1.4		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	CLOCK	pwm	0.1265	0.1512	0.7223	none	1.905	1.173	-0.7316	1.905		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ETV6	pbm+pwm	0.1217	0.1559	0.7224	none	1.253	1.294	0.0402	1.294	0.01773	0.1342
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	RFX1	pbm+pwm	0.1324	0.1448	0.7227	none	1.774	1.738	-0.03529	1.774	0.171	0.2639
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF577	pwm	0.1295	0.1473	0.7233	none	1.576	1.576	0	1.576		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ELF1	pwm	0.1269	0.1483	0.7248	none	1.225	1.335	0.1096	1.335		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	PRDM4	pwm	0.1296	0.1453	0.7251	none	1.604	1.571	-0.03345	1.604		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MYB	pbm+pwm	0.1319	0.1427	0.7254	none	1.517	1.332	-0.185	1.517	0.167	0.05954
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOSL1	pwm	0.1262	0.1484	0.7255	none	1.548	1.984	0.4362	1.984		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOXA2	pbm+pwm	0.1201	0.1544	0.7255	none	1.187	1.925	0.7376	1.925	0.1251	0.08307
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ERG	pbm+pwm	0.1257	0.1479	0.7264	none	1.548	1.523	-0.02525	1.548	0.05807	0.1015
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF1	pbm+pwm	0.1219	0.1514	0.7267	none	0.9707	0.8876	-0.08314	0.9707	0.2302	0.2292
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ELF4	pbm+pwm	0.1258	0.1471	0.7271	none	1.293	1.409	0.116	1.409	-0.006248	0.1208
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZBTB12	pbm+pwm	0.1205	0.1513	0.7282	none	1.424	1.472	0.0479	1.472	0.09125	0.08203
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HEY1	pwm	0.1223	0.1485	0.7292	none	1.465	1.267	-0.1984	1.465		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	FOSL2	pwm	0.122	0.1482	0.7298	none	1.446	2.047	0.6008	2.047		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	EGR2	pbm+pwm	0.1368	0.1328	0.7304	none	1.649	1.752	0.1025	1.752	0.08832	0.06531
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ETS1	pbm+pwm	0.1269	0.1426	0.7305	none	1.78	2.153	0.3731	2.153	0.05386	0.08356
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	KLF5	pwm	0.1212	0.1483	0.7305	none	1.125	1.219	0.09435	1.219		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	EGR1	pbm+pwm	0.1273	0.14	0.7327	none	1.504	1.531	0.02694	1.531	0.1345	0.0788
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ETV5	pbm+pwm	0.1273	0.14	0.7327	none	1.946	1.966	0.01986	1.966	0.06152	0.07172
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HIC1	pbm+pwm	0.1254	0.1418	0.7328	none	1.51	1.43	-0.07965	1.51	0.1179	0.1296
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	SP5	pwm	0.1216	0.1447	0.7337	none	1.401	1.495	0.09354	1.495		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	ZNF394	pwm	0.1157	0.1495	0.7348	none	0.9027	0.9219	0.01924	0.9219		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	OSR2	pbm+pwm	0.1205	0.1434	0.7361	none	1.865	2.452	0.5865	2.452	0.03995	0.03281
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	HAND2	pwm	0.1217	0.1421	0.7362	none	1.328	1.271	-0.05689	1.328		
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	IRF5	pbm+pwm	0.1246	0.138	0.7373	none	2.078	2.135	0.05724	2.135	0.06348	0.1053
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	BCL6B	pbm+pwm	0.125	0.1357	0.7394	none	1.876	2.004	0.1273	2.004	0.1526	0.1753
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	MAX	pbm+pwm	0.1212	0.1386	0.7402	none	2.187	1.954	-0.2331	2.187	0.2693	0.1642
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	NFATC2	pbm+pwm	0.116	0.1379	0.7461	none	1.965	2.062	0.09756	2.062	0.1375	0.1156
+rs10993994	chr10	51549496	T	C	C	T	risk_vs_other	ok	False	BHLHE40	pwm	0.1101	0.1252	0.7648	none	1.582	1.524	-0.05833	1.582		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CEBPB	pbm+pwm	0.8166	0.02699	0.1564	gained	2.779	4.162	1.383	4.162	0.2852	0.4199
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CEBPA	pbm+pwm	0.8163	0.02703	0.1566	gained	2.813	4.324	1.51	4.324	0.09717	0.3909
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CEBPG	pbm+pwm	0.7291	0.05174	0.2192	gained	2.783	4.141	1.357	4.141	0.0372	0.3677
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TFAP2C	pwm	0.09704	0.5271	0.3759	lost	4.092	3.412	-0.68	4.092		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TFAP2A	pwm	0.1142	0.5064	0.3794	lost	4.083	3.584	-0.4989	4.083		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF316	pwm	0.09551	0.4966	0.4079	none	4.012	3.322	-0.6901	4.012		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RFX1	pbm+pwm	0.4314	0.09919	0.4694	none	2.781	4.092	1.311	4.092	0.1089	0.3521
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF660	pwm	0.1624	0.357	0.4806	none	4.527	4.354	-0.1725	4.527		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NR1H3	pwm	0.3505	0.1077	0.5419	none	2.519	3.591	1.072	3.591		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZSCAN21	pwm	0.1088	0.3416	0.5496	none	3.309	2.138	-1.171	3.309		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RUNX1	pwm	0.3275	0.1137	0.5587	none	2.486	3.369	0.8834	3.369		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFIL3	pwm	0.3062	0.1074	0.5863	none	1.956	3.073	1.116	3.073		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	EBF1	pwm	0.1267	0.2771	0.5963	none	3.506	3.231	-0.2742	3.506		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF623	pwm	0.2735	0.129	0.5975	none	2.873	3.318	0.4452	3.318		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GLIS1	pwm	0.1411	0.257	0.6019	none	3.24	2.198	-1.042	3.24		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HLF	pwm	0.2717	0.1243	0.604	none	2.121	3.278	1.157	3.278		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RUNX2	pwm	0.2622	0.122	0.6157	none	2.392	3.309	0.9161	3.309		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF768	pwm	0.2291	0.1361	0.6348	none	2.765	3.319	0.5538	3.319		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RUNX3	pwm	0.2156	0.1483	0.6361	none	2.381	3.336	0.9547	3.336		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZFP69B	pwm	0.2172	0.1391	0.6437	none	2.556	3.057	0.502	3.057		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF121	pwm	0.2267	0.1279	0.6453	none	2.361	3.02	0.6587	3.02		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	DUX4	pwm	0.2313	0.1227	0.646	none	2.232	2.987	0.7548	2.987		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NR2C2	pwm	0.2259	0.1274	0.6467	none	1.642	2.747	1.105	2.747		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MEF2B	pwm	0.2213	0.1295	0.6492	none	2.4	3.017	0.6172	3.017		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF664	pwm	0.2141	0.1267	0.6591	none	3.278	3.502	0.2241	3.502		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	EBF3	pwm	0.1517	0.1866	0.6617	none	2.913	2.722	-0.1908	2.913		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CTCF	pwm	0.1954	0.1426	0.662	none	2.29	2.606	0.3162	2.606		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CTCFL	pwm	0.1499	0.187	0.6632	none	2.749	2.495	-0.2535	2.749		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HAND2	pwm	0.1731	0.1634	0.6635	none	2.151	2.63	0.4787	2.63		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF407	pwm	0.1412	0.1932	0.6656	none	2.649	1.965	-0.6839	2.649		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOS	pwm	0.194	0.1388	0.6672	none	1.6	2.74	1.14	2.74		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TP63	pwm	0.1801	0.1524	0.6675	none	3.109	3.027	-0.08244	3.109		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	THRB	pwm	0.1846	0.1479	0.6675	none	2.409	3.224	0.8155	3.224		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NRF1	pwm	0.1534	0.179	0.6675	none	2.948	2.824	-0.1234	2.948		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FEZF1	pwm	0.1965	0.135	0.6685	none	2.266	2.71	0.4438	2.71		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MAF	pwm	0.1721	0.1552	0.6727	none	2.717	2.737	0.01982	2.737		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MEIS2	pwm	0.1552	0.1721	0.6727	none	3.303	2.731	-0.5722	3.303		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RFX5	pwm	0.1977	0.1289	0.6734	none	2.098	2.829	0.7315	2.829		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	AR	pwm	0.1751	0.151	0.6739	none	2.686	2.04	-0.6464	2.686		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TP53	pwm	0.1746	0.1484	0.677	none	2.598	2.843	0.2456	2.843		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RELB	pwm	0.172	0.1506	0.6774	none	1.792	1.532	-0.2603	1.792		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB7A	pwm	0.1457	0.1769	0.6774	none	2.579	1.575	-1.004	2.579		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RXRA	pbm+pwm	0.1695	0.1511	0.6794	none	2.812	2.778	-0.0348	2.812	0.2666	0.2693
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GATA4	pwm	0.1718	0.1483	0.6798	none	1.219	1.263	0.04416	1.263		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF384	pwm	0.1718	0.1483	0.6798	none	1.28	1.126	-0.1538	1.28		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB6	pwm	0.1745	0.1456	0.6799	none	2.68	2.812	0.1315	2.812		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ONECUT2	pwm	0.1769	0.1427	0.6805	none	2.619	3.016	0.397	3.016		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GATA2	pwm	0.1712	0.1478	0.681	none	1.177	1.235	0.05828	1.235		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RELA	pwm	0.1712	0.1478	0.681	none	1.685	1.912	0.2262	1.912		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PBX2	pwm	0.1686	0.1503	0.681	none	2.316	2.039	-0.2766	2.316		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ARID1A	pwm	0.1628	0.1554	0.6818	none	0.8621	0.8157	-0.04639	0.8621		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF577	pwm	0.143	0.1751	0.682	none	2.595	2.024	-0.5711	2.595		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GLIS2	pbm+pwm	0.1263	0.1916	0.6821	none	2.726	1.876	-0.8501	2.726	0.1422	0.136
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	E2F1	pwm	0.172	0.1457	0.6823	none	2.211	1.348	-0.8628	2.211		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF2	pwm	0.1455	0.1717	0.6828	none	2.557	1.881	-0.6764	2.557		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	REST	pwm	0.16	0.1552	0.6848	none	2.196	1.395	-0.8017	2.196		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB48	pwm	0.1521	0.1631	0.6849	none	2.067	1.177	-0.8902	2.067		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB12	pbm+pwm	0.1252	0.1897	0.6851	none	2.707	1.776	-0.9303	2.707	0.1168	0.1982
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PRDM6	pwm	0.1762	0.1384	0.6854	none	1.149	1.972	0.8231	1.972		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXP1	pwm	0.1703	0.1443	0.6854	none	1.398	1.513	0.1151	1.513		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MAZ	pwm	0.1703	0.1443	0.6854	none	1.936	1.401	-0.535	1.936		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RXRB	pwm	0.1703	0.1443	0.6854	none	1.776	2.044	0.2682	2.044		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	YBX1	pwm	0.1703	0.1443	0.6854	none	2.523	2.621	0.09822	2.621		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	BHLHE40	pwm	0.1673	0.147	0.6856	none	2.082	1.832	-0.2499	2.082		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF5	pwm	0.1673	0.147	0.6856	none	1.757	1.244	-0.5135	1.757		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PRDM4	pwm	0.1673	0.147	0.6856	none	1.731	1.814	0.08308	1.814		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TCF21	pwm	0.1673	0.147	0.6856	none	1.625	1.804	0.1788	1.804		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	IKZF1	pwm	0.173	0.1413	0.6857	none	1.02	1.498	0.4786	1.498		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SP3	pwm	0.173	0.1413	0.6857	none	2.085	1.174	-0.9117	2.085		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MAFK	pbm+pwm	0.1828	0.1306	0.6867	none	2.889	3.041	0.1517	3.041	0.02425	0.1511
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PRDM9	pwm	0.1632	0.1499	0.687	none	2.179	2.085	-0.09398	2.179		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ATF2	pwm	0.1678	0.1447	0.6875	none	1.096	1.648	0.5522	1.648		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CLOCK	pwm	0.1678	0.1447	0.6875	none	1.323	1.361	0.03743	1.361		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	E2F8	pwm	0.1678	0.1447	0.6875	none	1.183	1.217	0.03379	1.217		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ESR1	pwm	0.1678	0.1447	0.6875	none	1.46	1.738	0.2777	1.738		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KMT2B	pwm	0.1678	0.1447	0.6875	none	2.307	2.363	0.05588	2.363		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MAFG	pwm	0.1678	0.1447	0.6875	none	2.216	2.371	0.1544	2.371		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFIA	pwm	0.1678	0.1447	0.6875	none	1.342	1.235	-0.107	1.342		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFIC	pwm	0.1678	0.1447	0.6875	none	1.447	1.568	0.1212	1.568		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PAX2	pwm	0.1678	0.1447	0.6875	none	2.097	2.237	0.1394	2.237		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB26	pwm	0.1678	0.1447	0.6875	none	1.587	1.684	0.09615	1.684		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF189	pwm	0.1678	0.1447	0.6875	none	2.19	2.319	0.1292	2.319		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF8	pwm	0.1708	0.1417	0.6875	none	1.412	1.099	-0.313	1.412		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFE2	pwm	0.1708	0.1417	0.6875	none	1.572	1.676	0.104	1.676		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB44	pwm	0.1708	0.1417	0.6875	none	1.412	1.854	0.442	1.854		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF24	pwm	0.1735	0.1389	0.6876	none	1.578	1.991	0.4122	1.991		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HINFP	pwm	0.1541	0.1578	0.6881	none	2.644	1.97	-0.6744	2.644		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXK2	pwm	0.1672	0.1442	0.6886	none	1.004	1.58	0.5757	1.58		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PATZ1	pwm	0.1672	0.1442	0.6886	none	2.084	1.884	-0.2006	2.084		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SOX6	pwm	0.1672	0.1442	0.6886	none	1.115	0.9631	-0.1524	1.115		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	STAT1	pwm	0.1672	0.1442	0.6886	none	1.806	2.046	0.2398	2.046		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TWIST1	pwm	0.1672	0.1442	0.6886	none	1.38	1.824	0.4438	1.824		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF534	pwm	0.1672	0.1442	0.6886	none	1.728	1.542	-0.1862	1.728		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF585B	pwm	0.1672	0.1442	0.6886	none	1.577	1.642	0.06544	1.642		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TCF4	pwm	0.1615	0.1498	0.6886	none	1.878	1.309	-0.5695	1.878		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CREM	pwm	0.1702	0.1411	0.6887	none	1.587	2.236	0.6483	2.236		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	EPAS1	pwm	0.1702	0.1411	0.6887	none	1.726	1.067	-0.6596	1.726		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MGA	pwm	0.1702	0.1411	0.6887	none	2.354	1.844	-0.5103	2.354		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MZF1	pwm	0.1702	0.1411	0.6887	none	1.509	1.39	-0.1197	1.509		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PBX3	pwm	0.1702	0.1411	0.6887	none	1.063	1.708	0.6459	1.708		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SP5	pwm	0.1702	0.1411	0.6887	none	1.414	1.221	-0.1931	1.414		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB20	pwm	0.1702	0.1411	0.6887	none	1.28	2.081	0.8005	2.081		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NKX2-1	pwm	0.1384	0.1729	0.6888	none	2.496	1.583	-0.9126	2.496		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KMT2A	pwm	0.1618	0.1487	0.6896	none	2.142	1.842	-0.2998	2.142		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	AHR	pwm	0.1425	0.1675	0.69	none	2.553	1.578	-0.9745	2.553		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	IKZF3	pwm	0.1675	0.1425	0.69	none	1.597	1.464	-0.1332	1.597		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MYOD1	pwm	0.1675	0.1425	0.69	none	1.264	1.462	0.1983	1.462		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SREBF2	pwm	0.1675	0.1425	0.69	none	1.557	1.675	0.1184	1.675		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	USF1	pwm	0.1675	0.1425	0.69	none	1.151	1.344	0.1925	1.344		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF143	pwm	0.1675	0.1425	0.69	none	1.554	1.429	-0.125	1.554		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF449	pwm	0.1619	0.148	0.6901	none	2.71	2.742	0.03275	2.742		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF394	pwm	0.1619	0.148	0.6901	none	2.307	2.185	-0.1229	2.307		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF341	pwm	0.1594	0.1502	0.6904	none	2.376	2.172	-0.2045	2.376		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF34	pwm	0.1707	0.1387	0.6906	none	1.507	2.074	0.5669	2.074		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXA3	pwm	0.1677	0.1416	0.6907	none	1.483	1.865	0.3821	1.865		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXO1	pwm	0.1677	0.1416	0.6907	none	1.254	1.406	0.1524	1.406		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF10	pwm	0.1677	0.1416	0.6907	none	1.724	1.496	-0.2284	1.724		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MYBL2	pwm	0.1677	0.1416	0.6907	none	1.21	1.756	0.546	1.756		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PGR	pwm	0.1677	0.1416	0.6907	none	2.007	1.151	-0.8567	2.007		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PPARG	pwm	0.1677	0.1416	0.6907	none	1.711	2.062	0.3509	2.062		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PRDM1	pwm	0.1677	0.1416	0.6907	none	1.605	1.027	-0.5778	1.605		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SMAD2	pwm	0.1677	0.1416	0.6907	none	1.416	1.698	0.2821	1.698		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TEAD3	pwm	0.1677	0.1416	0.6907	none	1.3	1.281	-0.01844	1.3		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TEAD4	pwm	0.1677	0.1416	0.6907	none	1.139	1.371	0.2318	1.371		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ISL1	pwm	0.1585	0.1503	0.6911	none	2.279	2.033	-0.246	2.279		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NEUROD1	pwm	0.1613	0.1474	0.6912	none	1.849	1.569	-0.2807	1.849		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	OLIG2	pwm	0.1613	0.1474	0.6912	none	2.621	2.462	-0.1588	2.621		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	IKZF2	pwm	0.1613	0.1475	0.6912	none	1.512	1.693	0.1813	1.693		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXA1	pwm	0.1716	0.137	0.6913	none	1.728	2.268	0.54	2.268		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HIF3A	pwm	0.1593	0.1488	0.6919	none	2.113	1.723	-0.3903	2.113		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF574	pwm	0.158	0.1498	0.6923	none	2.256	2.005	-0.251	2.256		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ATF3	pwm	0.1694	0.1377	0.6929	none	1.41	2.272	0.8624	2.272		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GRHL2	pwm	0.1618	0.1451	0.6931	none	2.149	1.647	-0.5023	2.149		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MEF2D	pwm	0.1618	0.1451	0.6931	none	1.909	1.957	0.04812	1.957		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NANOG	pwm	0.1618	0.1451	0.6931	none	1.962	1.842	-0.1205	1.962		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFKB1	pwm	0.1618	0.1451	0.6931	none	1.413	1.564	0.1516	1.564		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NR2F1	pwm	0.1618	0.1451	0.6931	none	1.768	2.098	0.3304	2.098		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NR2F6	pwm	0.1618	0.1451	0.6931	none	2.455	2.405	-0.05066	2.455		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SP2	pwm	0.1618	0.1451	0.6931	none	2.133	2.046	-0.0874	2.133		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB17	pwm	0.1618	0.1451	0.6931	none	1.715	1.562	-0.1535	1.715		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB2	pwm	0.1618	0.1451	0.6931	none	1.498	1.321	-0.177	1.498		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF282	pwm	0.1451	0.1618	0.6931	none	1.85	1.091	-0.7585	1.85		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF335	pwm	0.1618	0.1451	0.6931	none	1.843	1.728	-0.1147	1.843		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF382	pwm	0.1618	0.1451	0.6931	none	1.493	1.751	0.2581	1.751		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZSCAN29	pwm	0.1618	0.1451	0.6931	none	1.386	1.251	-0.135	1.386		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MXI1	pwm	0.1617	0.1451	0.6931	none	1.494	1.583	0.08936	1.583		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PAX8	pwm	0.1617	0.1451	0.6931	none	1.748	1.753	0.005596	1.753		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ESR2	pwm	0.1692	0.1376	0.6932	none	1.41	1.979	0.5693	1.979		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZIC2	pbm+pwm	0.1376	0.1692	0.6932	none	2.499	1.986	-0.5134	2.499	0.3325	0.2866
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF770	pwm	0.1692	0.1376	0.6932	none	1.982	2.239	0.2576	2.239		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF692	pwm	0.1663	0.1404	0.6934	none	1.897	1.394	-0.5033	1.897		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TAL1	pwm	0.1547	0.1511	0.6942	none	1.322	1.831	0.5085	1.831		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TBP	pbm+pwm	0.1721	0.1337	0.6942	none	0.6199	0.899	0.2791	0.899	0.103	0.1793
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ATF4	pwm	0.1753	0.1304	0.6943	none	1.678	2.247	0.5685	2.247		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HNF4A	pbm+pwm	0.1621	0.1434	0.6945	none	1.425	1.285	-0.1402	1.425	0.2773	0.2544
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MYCN	pwm	0.1621	0.1434	0.6945	none	1.811	1.831	0.02077	1.831		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB40	pwm	0.1621	0.1434	0.6945	none	1.067	1.054	-0.01306	1.067		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF76	pwm	0.1434	0.1621	0.6945	none	2.419	1.768	-0.6501	2.419		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NR2C1	pwm	0.1667	0.138	0.6953	none	1.552	1.951	0.3986	1.951		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TBX21	pwm	0.138	0.1667	0.6953	none	2.418	1.451	-0.9672	2.418		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MIXL1	pwm	0.158	0.1467	0.6953	none	1.334	1.984	0.6505	1.984		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TFE3	pwm	0.1606	0.144	0.6954	none	1.271	1.468	0.1969	1.468		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	JUNB	pwm	0.1605	0.144	0.6954	none	1.587	2.162	0.5749	2.162		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MITF	pwm	0.1605	0.144	0.6954	none	1.72	1.835	0.1146	1.835		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MNT	pwm	0.1605	0.144	0.6954	none	1.64	1.726	0.08564	1.726		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MYC	pwm	0.1605	0.144	0.6954	none	1.782	1.898	0.1156	1.898		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SCRT1	pwm	0.1605	0.144	0.6954	none	1.662	1.655	-0.007042	1.662		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZFP91	pwm	0.1605	0.144	0.6954	none	1.828	1.833	0.00484	1.833		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF17	pwm	0.1469	0.1571	0.696	none	1.878	1.392	-0.4854	1.878		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF9	pwm	0.1569	0.1467	0.6964	none	1.833	1.507	-0.3262	1.833		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RARA	pbm+pwm	0.1569	0.1467	0.6964	none	1.5	2.241	0.74	2.241	0.15	0.2551
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	VDR	pwm	0.1569	0.1467	0.6964	none	2.069	1.668	-0.4013	2.069		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	E4F1	pwm	0.1609	0.1424	0.6968	none	1.601	1.41	-0.1917	1.601		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GATA1	pwm	0.1609	0.1424	0.6968	none	1.35	1.381	0.0316	1.381		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ATOH1	pwm	0.1607	0.1422	0.6971	none	1.652	1.691	0.0386	1.691		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	BACH1	pwm	0.1607	0.1422	0.6971	none	1.873	1.899	0.02613	1.899		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZFP64	pwm	0.1607	0.1422	0.6971	none	1.55	1.35	-0.1995	1.55		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	E2F6	pwm	0.1444	0.1584	0.6972	none	1.29	0.8082	-0.4819	1.29		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZBTB33	pwm	0.1584	0.1444	0.6972	none	2.07	1.787	-0.2824	2.07		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HIF1A	pwm	0.1557	0.1469	0.6974	none	2.251	1.824	-0.4276	2.251		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NR3C1	pwm	0.1535	0.1491	0.6975	none	1.597	1.226	-0.3707	1.597		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	RBPJ	pwm	0.1491	0.1535	0.6975	none	2.14	1.755	-0.3853	2.14		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF444	pwm	0.1491	0.1535	0.6975	none	1.459	0.9865	-0.4726	1.459		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFYC	pwm	0.1582	0.1442	0.6975	none	2.127	2.259	0.1328	2.259		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF146	pwm	0.1582	0.1442	0.6975	none	1.552	1.954	0.4026	1.954		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ELF1	pwm	0.1609	0.1413	0.6978	none	1.424	1.915	0.4904	1.915		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SOX2	pwm	0.1609	0.1413	0.6978	none	1.518	1.854	0.3362	1.854		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	VEZF1	pwm	0.1609	0.1413	0.6978	none	1.169	1.278	0.1094	1.278		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZSCAN5C	pwm	0.1609	0.1413	0.6978	none	1.918	2.061	0.143	2.061		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ASCL1	pwm	0.1608	0.1413	0.6979	none	1.404	1.31	-0.09383	1.404		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFATC3	pwm	0.1608	0.1413	0.6979	none	1.301	1.652	0.351	1.652		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFIB	pwm	0.1608	0.1413	0.6979	none	1.752	1.473	-0.2789	1.752		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SMAD4	pwm	0.1608	0.1413	0.6979	none	1.684	1.601	-0.08247	1.684		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF10	pwm	0.1608	0.1413	0.6979	none	1.396	1.284	-0.1125	1.396		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TCF7	pbm+pwm	0.1802	0.1212	0.6986	none	1.712	2.458	0.7459	2.458	-0.004162	0.1584
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	EGR2	pbm+pwm	0.1538	0.1473	0.699	none	1.505	1.364	-0.1413	1.505	0.2627	0.00018
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TBX5	pwm	0.1473	0.1538	0.699	none	2.448	1.799	-0.6496	2.448		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CUX1	pbm+pwm	0.1561	0.1446	0.6993	none	3.019	3.009	-0.0095	3.019	0.1082	0.00634
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ERF	pwm	0.1587	0.1416	0.6997	none	1.566	1.645	0.07827	1.645		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	STAT3	pwm	0.1587	0.1416	0.6997	none	1.065	1.16	0.09443	1.16		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZEB2	pwm	0.1587	0.1416	0.6997	none	1.786	1.879	0.09318	1.879		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SNAI2	pbm+pwm	0.1387	0.161	0.7003	none	2.005	1.248	-0.7577	2.005	0.1305	0.209
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	XBP1	pbm+pwm	0.1798	0.1199	0.7003	none	1.912	2.628	0.7162	2.628	0.209	0.2571
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SP7	pwm	0.1578	0.1418	0.7004	none	1.058	1.263	0.2047	1.263		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	IRF2	pwm	0.166	0.1333	0.7006	none	1.186	1.831	0.6449	1.831		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF184	pwm	0.1508	0.1478	0.7014	none	2.126	1.766	-0.3598	2.126		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ESRRA	pbm+pwm	0.1718	0.1267	0.7014	none	1.756	2.161	0.4054	2.161	0.2262	0.2373
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TEAD1	pwm	0.1603	0.138	0.7017	none	1.265	1.591	0.3259	1.591		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ARNT	pwm	0.15	0.1479	0.7021	none	2.203	1.786	-0.4171	2.203		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MYB	pbm+pwm	0.1695	0.1278	0.7027	none	1.291	1.863	0.5726	1.863	0.1989	0.3064
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	YY1	pwm	0.1565	0.1406	0.7029	none	1.691	1.159	-0.5326	1.691		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SIX2	pbm+pwm	0.1681	0.1267	0.7052	none	1.071	1.957	0.8858	1.957	0.0946	0.05057
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOSL2	pwm	0.1682	0.126	0.7058	none	1.405	2.144	0.7395	2.144		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	IRF5	pbm+pwm	0.1682	0.126	0.7058	none	1.317	1.79	0.4735	1.79	0.08783	0.1372
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	IRF4	pbm+pwm	0.1678	0.1257	0.7065	none	1.297	1.786	0.4894	1.786	-0.03281	0.2006
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PBX1	pbm+pwm	0.1557	0.1371	0.7073	none	2.202	1.929	-0.2726	2.202	0.1117	0.009247
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TFAP4	pwm	0.1557	0.1371	0.7073	none	1.253	1.481	0.2286	1.481		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZEB1	pwm	0.1557	0.1371	0.7073	none	1.536	1.493	-0.04246	1.536		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GMEB1	pbm+pwm	0.1544	0.1373	0.7083	none	2.217	2.038	-0.1789	2.217	0.1752	0.1124
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SATB1	pwm	0.1544	0.1373	0.7083	none	0.9137	1.057	0.143	1.057		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF148	pwm	0.1544	0.1373	0.7083	none	1.424	1.341	-0.08351	1.424		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CREB1	pbm+pwm	0.1654	0.1261	0.7086	none	1.252	2.006	0.7542	2.006	0.08405	0.05469
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZSCAN4	pbm+pwm	0.1488	0.142	0.7092	none	1.955	1.52	-0.4357	1.955	0.2544	0.1833
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ATF1	pbm+pwm	0.1571	0.1334	0.7094	none	1.452	2.051	0.5999	2.051	0.1266	0.2058
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	MAX	pbm+pwm	0.1525	0.1376	0.7099	none	1.666	1.936	0.2697	1.936	0.2181	0.1636
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TCF12	pwm	0.1462	0.1435	0.7104	none	1.617	1.246	-0.3708	1.617		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOSL1	pwm	0.1559	0.1332	0.7109	none	1.269	2.002	0.733	2.002		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXA2	pbm+pwm	0.1559	0.1332	0.7109	none	1.576	2.064	0.4882	2.064	0.007629	0.1949
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SCRT2	pwm	0.1559	0.1332	0.7109	none	1.403	1.886	0.4832	1.886		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ATF7	pwm	0.1599	0.1276	0.7125	none	1.093	1.656	0.5629	1.656		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PKNOX1	pbm+pwm	0.1409	0.1466	0.7125	none	2.153	1.936	-0.2169	2.153	0.1443	-0.1252
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZFX	pwm	0.1492	0.1377	0.7131	none	1.05	1.086	0.03596	1.086		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	EGR1	pbm+pwm	0.1405	0.1462	0.7133	none	1.827	1.25	-0.5768	1.827	0.2532	0.1531
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SP1	pwm	0.1405	0.1462	0.7133	none	1.801	1.059	-0.7418	1.801		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ETV1	pbm+pwm	0.1561	0.1301	0.7137	none	1.403	1.745	0.342	1.745	0.07489	0.08612
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	BCL6B	pbm+pwm	0.1484	0.1378	0.7137	none	1.642	1.322	-0.3204	1.642	0.09583	0.2028
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HIC1	pbm+pwm	0.1482	0.1376	0.7143	none	1.972	1.679	-0.2932	1.972	0.1092	0.1166
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ETS1	pbm+pwm	0.1563	0.1292	0.7145	none	1.654	1.873	0.2186	1.873	-0.00745	0.06622
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ETV6	pbm+pwm	0.1547	0.1302	0.7151	none	1.398	1.821	0.4234	1.821	0.03259	0.04425
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FOXM1	pbm+pwm	0.1687	0.1159	0.7154	none	1.663	2.363	0.6998	2.363	-0.0242	0.1127
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	JUND	pbm+pwm	0.1565	0.1278	0.7156	none	1.498	1.964	0.4659	1.964	0.05475	0.07513
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	PHOX2B	pbm+pwm	0.1437	0.1406	0.7157	none	1.323	1.946	0.6228	1.946	0.04858	0.08533
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	OSR2	pbm+pwm	0.1564	0.1277	0.7159	none	1.423	2.222	0.7987	2.222	0.1669	0.1559
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ZNF18	pwm	0.1435	0.1405	0.716	none	1.897	1.232	-0.6656	1.897		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SIX4	pbm+pwm	0.1418	0.1418	0.7163	none	1.356	2.123	0.7674	2.123	0.1313	0.02043
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	BCL6	pbm+pwm	0.1635	0.1196	0.7169	none	1.411	1.508	0.09702	1.508	-0.08832	0.1967
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	LEF1	pbm+pwm	0.1554	0.1253	0.7193	none	1.922	1.911	-0.01159	1.922	0.009872	0.1582
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GABPA	pbm+pwm	0.1545	0.1261	0.7194	none	1.427	1.853	0.426	1.853	0.2421	0.1519
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TCF3	pbm+pwm	0.1545	0.1261	0.7194	none	2.034	1.306	-0.7288	2.034	0.1016	0.1439
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	CDX2	pbm+pwm	0.1443	0.1355	0.7201	none	1.634	1.14	-0.4938	1.634	0.004162	0.05753
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	JUN	pbm+pwm	0.1544	0.1253	0.7203	none	1.536	2.409	0.8732	2.409	-0.001614	0.0968
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SRF	pbm+pwm	0.1544	0.1253	0.7203	none	1.835	1.974	0.1384	1.974	-0.008522	0.174
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	FLI1	pbm+pwm	0.1468	0.1323	0.7209	none	1.521	2.033	0.5119	2.033	-0.01755	0.02061
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GATA3	pbm+pwm	0.1468	0.1323	0.7209	none	1.271	1.158	-0.1123	1.271	0.1593	0.02841
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF11	pbm+pwm	0.1421	0.1364	0.7215	none	1.516	1.145	-0.371	1.516	-0.01648	-0.02196
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ERG	pbm+pwm	0.148	0.1293	0.7226	none	1.37	1.831	0.4612	1.831	0.00565	0.04587
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	KLF1	pbm+pwm	0.1366	0.1394	0.724	none	1.604	0.9346	-0.6696	1.604	0.2416	-0.0013
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	WT1	pbm+pwm	0.1394	0.1366	0.724	none	1.551	1.375	-0.1763	1.551	0.1067	-0.0506
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SOX13	pbm+pwm	0.1426	0.1328	0.7247	none	1.779	1.63	-0.1486	1.779	0.08923	0.2233
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	GATA6	pbm+pwm	0.1453	0.1296	0.7251	none	1.276	1.162	-0.114	1.276	0.132	0.0592
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	TBX3	pwm	0.1327	0.1395	0.7278	none	2.124	1.313	-0.8113	2.124		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ETV5	pbm+pwm	0.1453	0.1261	0.7286	none	1.788	2.189	0.4016	2.189	-0.01996	-0.01677
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HOXB13	pbm+pwm	0.1368	0.1328	0.7304	none	1.205	1.018	-0.1869	1.205	-0.01564	-0.06512
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ELF4	pbm+pwm	0.1426	0.1269	0.7305	none	1.455	1.956	0.5005	1.956	-0.0542	0.03384
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	OTX2	pbm+pwm	0.1397	0.1296	0.7307	none	1.477	1.117	-0.3595	1.477	-0.05734	-0.04602
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HEY1	pwm	0.14	0.1273	0.7327	none	1.285	0.9947	-0.2899	1.285		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	ELF3	pbm+pwm	0.1453	0.1192	0.7354	none	1.4	1.974	0.5739	1.974	0.00016	0.1231
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SMAD5	pwm	0.139	0.1255	0.7355	none	1.318	1.337	0.01912	1.337		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	USF2	pwm	0.138	0.1246	0.7373	none	1.447	1.417	-0.02941	1.447		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SOX5	pbm+pwm	0.1395	0.1211	0.7394	none	0.9386	1.055	0.116	1.055	0.09552	0.236
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SMAD3	pbm+pwm	0.1386	0.1212	0.7402	none	1.632	1.707	0.07518	1.707	0.1066	-0.03162
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	NFATC2	pbm+pwm	0.1387	0.1201	0.7411	none	1.31	1.562	0.2516	1.562	0.0816	0.05389
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	HES1	pwm	0.1259	0.125	0.7491	none	2.253	1.615	-0.6383	2.253		
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	POU2F1	pbm+pwm	0.1269	0.1174	0.7557	none	0.918	1.157	0.2393	1.157	-0.06213	-0.01467
+rs12740374	chr1	109817590	G	T	G	T	risk_vs_other	ok	False	SPI1	pwm	0.131	0.1094	0.7597	none	1.161	1.91	0.7484	1.91		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ESRRA	pbm+pwm	0.8331	0.03707	0.1298	gained	2.211	3.517	1.306	3.517	0.3694	0.4868
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ONECUT2	pwm	0.0657	0.6567	0.2776	lost	5.003	3.915	-1.088	5.003		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CUX1	pbm+pwm	0.05301	0.6315	0.3155	lost	4.907	4.152	-0.7554	4.907	0.4824	0.4509
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GATA3	pbm+pwm	0.09261	0.4458	0.4616	none	2.439	1.344	-1.096	2.439	0.4233	0.3267
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SOX2	pwm	0.4164	0.09091	0.4927	none	3.23	4.041	0.8113	4.041		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXA2	pbm+pwm	0.08995	0.412	0.498	none	3.02	1.996	-1.024	3.02	0.448	0.2439
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CREB1	pbm+pwm	0.3864	0.09297	0.5207	none	1.649	2.553	0.9038	2.553	0.09229	0.4221
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PKNOX1	pbm+pwm	0.3864	0.09297	0.5207	none	1.547	2.953	1.406	2.953	0.1037	0.4668
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SIX2	pbm+pwm	0.1025	0.338	0.5594	none	2.539	1.852	-0.6872	2.539	0.4622	0.1519
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TBP	pbm+pwm	0.1067	0.3159	0.5774	none	1.994	1.304	-0.6906	1.994	0.4104	0.1857
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXM1	pbm+pwm	0.111	0.2919	0.5971	none	2.717	1.684	-1.033	2.717	0.2505	0.2019
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXA1	pwm	0.1194	0.2819	0.5987	none	3.056	1.963	-1.093	3.056		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RARA	pbm+pwm	0.2382	0.1444	0.6173	none	1.901	3.028	1.127	3.028	0.1675	0.354
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GATA6	pbm+pwm	0.1164	0.2581	0.6256	none	2.458	2.511	0.05272	2.511	0.4216	0.3408
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NR2C1	pwm	0.2581	0.1164	0.6256	none	1.705	2.782	1.077	2.782		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PBX1	pbm+pwm	0.2617	0.1096	0.6287	none	2.35	2.718	0.3679	2.718	0.3684	0.396
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ESR1	pwm	0.2377	0.1333	0.629	none	2.158	3.332	1.174	3.332		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RXRA	pbm+pwm	0.1916	0.1779	0.6305	none	1.574	2.523	0.9489	2.523	0.2435	0.2598
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOS	pwm	0.2294	0.133	0.6376	none	2.627	3.431	0.8038	3.431		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SOX13	pbm+pwm	0.1543	0.2012	0.6445	none	2.123	2.446	0.3233	2.446	0.3708	0.262
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SIX4	pbm+pwm	0.1279	0.2199	0.6522	none	1.785	1.86	0.07561	1.86	0.3894	0.1566
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MAFK	pbm+pwm	0.1484	0.195	0.6566	none	2.736	2.622	-0.1144	2.736	0.3518	0.1871
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB20	pwm	0.1445	0.1985	0.657	none	2.738	2.491	-0.247	2.738		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TFAP2C	pwm	0.146	0.1955	0.6584	none	3.143	3.012	-0.131	3.143		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXA3	pwm	0.1431	0.1981	0.6588	none	2.82	1.842	-0.9775	2.82		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB40	pwm	0.1431	0.1981	0.6588	none	2.724	2.207	-0.5167	2.724		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	POU2F1	pbm+pwm	0.1302	0.2084	0.6614	none	2.358	1.998	-0.3596	2.358	0.3501	0.2952
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CEBPA	pbm+pwm	0.1282	0.2094	0.6624	none	2.836	2.598	-0.2377	2.836	0.2129	0.2188
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TAL1	pwm	0.1639	0.1735	0.6627	none	2.384	2.43	0.04619	2.43		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NR2F1	pwm	0.2096	0.1271	0.6633	none	1.414	2.604	1.19	2.604		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFKB1	pwm	0.1603	0.1764	0.6633	none	0.6204	0.9559	0.3355	0.9559		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NR2C2	pwm	0.2079	0.1273	0.6648	none	1.577	2.668	1.091	2.668		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PAX8	pwm	0.1961	0.1388	0.6651	none	1.972	2.748	0.7761	2.748		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MEIS2	pwm	0.208	0.1266	0.6654	none	1.564	2.666	1.102	2.666		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KMT2B	pwm	0.1604	0.1737	0.6659	none	0.7427	0.6163	-0.1263	0.7427		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MIXL1	pwm	0.1801	0.1524	0.6675	none	2.769	3.027	0.2581	3.027		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SOX5	pbm+pwm	0.1563	0.1761	0.6677	none	2.197	2.479	0.2817	2.479	0.3596	0.2749
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HIC1	pbm+pwm	0.2082	0.1227	0.6691	none	1.396	2.07	0.6739	2.07	0.4033	0.3892
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SREBF2	pwm	0.1456	0.1851	0.6693	none	2.893	2.523	-0.3702	2.893		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	BCL6	pbm+pwm	0.1426	0.1852	0.6721	none	1.766	1.242	-0.5239	1.766	0.2834	0.2063
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TBX5	pwm	0.1588	0.169	0.6722	none	2.789	2.69	-0.09903	2.789		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TCF12	pwm	0.1552	0.1721	0.6727	none	0.9127	0.8353	-0.07734	0.9127		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	EBF3	pwm	0.1492	0.1777	0.6731	none	0.6594	0.6687	0.00924	0.6687		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SNAI2	pbm+pwm	0.1487	0.1782	0.6731	none	1.143	1.111	-0.03151	1.143	0.3225	0.2756
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF11	pbm+pwm	0.1575	0.1692	0.6732	none	1.325	1.771	0.4468	1.771	0.355	0.3049
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CEBPG	pbm+pwm	0.1289	0.1977	0.6734	none	2.74	2.455	-0.2854	2.74	0.2466	0.2864
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	IKZF2	pwm	0.1751	0.151	0.6739	none	0.8299	1.093	0.2626	1.093		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXK2	pwm	0.1415	0.1837	0.6748	none	2.2	1.26	-0.9391	2.2		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	LEF1	pbm+pwm	0.1415	0.1837	0.6748	none	1.867	2.373	0.5059	2.373	0.4167	0.3247
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ETS1	pbm+pwm	0.1313	0.1939	0.6748	none	2.593	1.986	-0.6064	2.593	0.2177	0.1863
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXP1	pwm	0.1463	0.1787	0.675	none	2.454	1.469	-0.9856	2.454		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CTCFL	pwm	0.1492	0.1755	0.6753	none	0.6083	0.7792	0.1709	0.7792		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GLIS2	pbm+pwm	0.1492	0.1755	0.6753	none	1.204	1.123	-0.08095	1.204	0.3413	0.2124
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KMT2A	pwm	0.1492	0.1755	0.6753	none	0.5874	0.719	0.1317	0.719		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	XBP1	pbm+pwm	0.1969	0.1275	0.6756	none	2.256	2.597	0.3409	2.597	0.1409	0.1216
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SATB1	pwm	0.1465	0.1778	0.6757	none	2.976	2.486	-0.4897	2.976		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TCF21	pwm	0.1548	0.1687	0.6764	none	1.504	1.407	-0.09745	1.504		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GATA4	pwm	0.1599	0.1635	0.6766	none	1.976	1.135	-0.8415	1.976		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CDX2	pbm+pwm	0.1391	0.1842	0.6767	none	1.852	1.777	-0.07434	1.852	0.3789	0.2942
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SRF	pbm+pwm	0.1387	0.1843	0.677	none	1.71	1.163	-0.5467	1.71	0.3086	0.15
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TCF7	pbm+pwm	0.1506	0.172	0.6774	none	1.282	1.605	0.3231	1.605	0.3367	0.2947
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MYCN	pwm	0.1544	0.1682	0.6774	none	1.473	1.451	-0.02278	1.473		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF148	pwm	0.159	0.1626	0.6783	none	0.9767	0.9234	-0.05331	0.9767		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	EBF1	pwm	0.1488	0.1724	0.6788	none	0.6491	0.6555	0.006381	0.6555		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ATF2	pwm	0.1621	0.1585	0.6793	none	2.147	2.476	0.329	2.476		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MYB	pbm+pwm	0.1585	0.1621	0.6793	none	0.9147	1.206	0.2915	1.206	0.1061	0.1118
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NANOG	pwm	0.1514	0.1688	0.6798	none	2.73	2.484	-0.2454	2.73		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOXO1	pwm	0.1483	0.1718	0.6798	none	1.983	1.149	-0.8334	1.983		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF24	pwm	0.1718	0.1483	0.6798	none	2.279	2.662	0.3825	2.662		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PHOX2B	pbm+pwm	0.1456	0.1745	0.6799	none	2.37	2.544	0.1739	2.544	0.3406	0.3279
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TBX21	pwm	0.1456	0.1745	0.6799	none	2.726	2.564	-0.1619	2.726		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF17	pwm	0.1624	0.1573	0.6803	none	2.565	2.813	0.248	2.813		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TP63	pwm	0.1506	0.169	0.6804	none	2.731	2.499	-0.2319	2.731		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TP53	pwm	0.159	0.16	0.6811	none	2.855	2.726	-0.1298	2.855		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF660	pwm	0.16	0.159	0.6811	none	2.665	2.772	0.1076	2.772		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RELB	pwm	0.1628	0.1554	0.6818	none	0.7252	1.054	0.3288	1.054		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB2	pwm	0.1554	0.1628	0.6819	none	0.9848	0.9556	-0.02912	0.9848		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZFX	pwm	0.1693	0.1488	0.6819	none	0.5691	1.161	0.5916	1.161		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF382	pwm	0.1588	0.1588	0.6824	none	1.196	1.26	0.06454	1.26		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ELF3	pbm+pwm	0.1485	0.169	0.6825	none	1.461	1.464	0.003393	1.464	0.3152	0.1808
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FEZF1	pwm	0.1585	0.1585	0.6829	none	1.103	1.058	-0.0457	1.103		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZEB2	pwm	0.1552	0.16	0.6848	none	1.251	1.256	0.005231	1.256		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PAX2	pwm	0.1762	0.1384	0.6854	none	1.967	2.562	0.5948	2.562		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB12	pbm+pwm	0.1311	0.1834	0.6855	none	1.572	0.8652	-0.7073	1.572	0.2035	0.0164
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF407	pwm	0.1673	0.147	0.6856	none	1.063	1.544	0.4811	1.544		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	WT1	pbm+pwm	0.1413	0.173	0.6857	none	1.39	1.349	-0.04099	1.39	0.3291	0.303
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CTCF	pwm	0.151	0.1629	0.686	none	0.7642	0.8236	0.05939	0.8236		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MYOD1	pwm	0.151	0.1629	0.686	none	1.062	1.012	-0.0504	1.062		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFATC2	pbm+pwm	0.151	0.1629	0.686	none	1.877	1.972	0.09505	1.972	0.238	0.1763
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SMAD5	pwm	0.1629	0.151	0.686	none	1.026	1.794	0.7679	1.794		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF34	pwm	0.1753	0.1386	0.6861	none	1.515	2.319	0.8043	2.319		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CREM	pwm	0.1927	0.1208	0.6864	none	1.641	2.676	1.035	2.676		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MYC	pwm	0.156	0.1575	0.6865	none	1.568	1.406	-0.1625	1.568		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF335	pwm	0.1575	0.156	0.6865	none	2.144	2.445	0.3011	2.445		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	IRF4	pbm+pwm	0.1539	0.1587	0.6874	none	1.586	1.526	-0.06061	1.586	0.2476	0.02458
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MNT	pwm	0.1587	0.1539	0.6874	none	1.218	1.52	0.3024	1.52		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ESR2	pwm	0.1708	0.1417	0.6875	none	1.438	2.402	0.9631	2.402		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RXRB	pwm	0.1708	0.1417	0.6875	none	1.419	2.086	0.6668	2.086		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	E4F1	pwm	0.1541	0.1578	0.6881	none	1.561	1.491	-0.06923	1.561		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFATC3	pwm	0.1541	0.1578	0.6881	none	1.321	1.178	-0.1434	1.321		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PATZ1	pwm	0.1541	0.1578	0.6881	none	1.086	0.9797	-0.1061	1.086		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PBX2	pwm	0.1541	0.1578	0.6881	none	2.049	2.274	0.2246	2.274		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RUNX1	pwm	0.1541	0.1578	0.6881	none	0.9962	1.031	0.03525	1.031		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB26	pwm	0.1541	0.1578	0.6881	none	2.459	1.655	-0.8039	2.459		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZSCAN5C	pwm	0.1541	0.1578	0.6881	none	2.481	2.504	0.02275	2.504		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GATA1	pwm	0.1615	0.1498	0.6886	none	2.357	2.563	0.206	2.563		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF341	pwm	0.1498	0.1615	0.6886	none	1.085	1.122	0.03716	1.122		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF534	pwm	0.1566	0.1543	0.6891	none	1.268	1.537	0.2694	1.537		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	IRF5	pbm+pwm	0.1487	0.1618	0.6896	none	1.7	1.21	-0.4905	1.7	0.1974	0.05591
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	VDR	pwm	0.1675	0.1425	0.69	none	1.403	2.131	0.7272	2.131		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TBX3	pwm	0.148	0.1619	0.6901	none	2.592	2.59	-0.001644	2.592		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	IKZF1	pwm	0.1538	0.156	0.6902	none	1.408	1.282	-0.126	1.408		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PRDM4	pwm	0.156	0.1538	0.6902	none	1.335	1.517	0.1816	1.517		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF282	pwm	0.1502	0.1594	0.6904	none	1.064	0.9882	-0.07543	1.064		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB33	pwm	0.1511	0.1584	0.6905	none	1.292	1.299	0.00751	1.299		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TCF3	pbm+pwm	0.1387	0.1707	0.6906	none	0.836	0.8252	-0.01071	0.836	0.3704	0.2751
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZSCAN4	pbm+pwm	0.1416	0.1677	0.6907	none	1.61	1.488	-0.1226	1.61	0.3088	0.1835
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF1	pbm+pwm	0.1475	0.1613	0.6912	none	1.277	1.516	0.2388	1.516	0.228	0.2361
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HINFP	pwm	0.1541	0.1541	0.6918	none	1.412	2.124	0.7122	2.124		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RUNX2	pwm	0.1541	0.1541	0.6918	none	1.521	1.484	-0.03756	1.521		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TEAD1	pwm	0.1541	0.1541	0.6918	none	2.038	2.457	0.4191	2.457		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TWIST1	pwm	0.1541	0.1541	0.6918	none	2.133	1.845	-0.2881	2.133		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF316	pwm	0.1541	0.1541	0.6918	none	1.759	1.425	-0.3342	1.759		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF449	pwm	0.1541	0.1541	0.6918	none	1.254	1.588	0.3346	1.588		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZSCAN29	pwm	0.1541	0.1541	0.6918	none	1.507	1.394	-0.1134	1.507		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GATA2	pwm	0.158	0.1498	0.6923	none	2.411	2.485	0.07357	2.485		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF10	pwm	0.158	0.1498	0.6923	none	1.175	1.586	0.4114	1.586		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MAZ	pwm	0.158	0.1498	0.6923	none	1.073	1.362	0.2891	1.362		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MITF	pwm	0.1498	0.158	0.6923	none	1.886	1.874	-0.01256	1.886		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	OLIG2	pwm	0.158	0.1498	0.6923	none	1.849	1.106	-0.7433	1.849		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PGR	pwm	0.1498	0.158	0.6923	none	1.291	2.016	0.7251	2.016		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PRDM9	pwm	0.1498	0.158	0.6923	none	1.574	1.299	-0.2755	1.574		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SP3	pwm	0.158	0.1498	0.6923	none	1.293	1.715	0.4215	1.715		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF444	pwm	0.1498	0.158	0.6923	none	1.009	0.9781	-0.03065	1.009		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF623	pwm	0.1565	0.1508	0.6927	none	1.859	1.943	0.0843	1.943		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	JUNB	pwm	0.1478	0.1591	0.693	none	1.545	1.983	0.4372	1.983		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MAFG	pwm	0.1478	0.1591	0.693	none	2.597	2.436	-0.1608	2.597		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NKX2-1	pwm	0.1591	0.1478	0.693	none	0.8987	1.297	0.398	1.297		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SMAD4	pwm	0.1591	0.1478	0.693	none	0.7234	1.472	0.7491	1.472		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF384	pwm	0.1451	0.1618	0.6931	none	1.394	1.199	-0.1944	1.394		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ETV6	pbm+pwm	0.1451	0.1617	0.6931	none	1.563	1.506	-0.05655	1.563	0.1614	0.1841
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HOXB13	pbm+pwm	0.1376	0.1692	0.6932	none	1.866	1.777	-0.08815	1.866	0.3208	0.1356
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MAX	pbm+pwm	0.1376	0.1692	0.6932	none	2.087	1.909	-0.1779	2.087	0.3687	0.3992
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFIC	pwm	0.1692	0.1376	0.6932	none	1.078	1.827	0.7493	1.827		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	OSR2	pbm+pwm	0.1376	0.1692	0.6932	none	2.761	1.886	-0.8751	2.761	0.2003	0.09198
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RELA	pwm	0.1692	0.1376	0.6932	none	0.7765	1.309	0.5328	1.309		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SP5	pwm	0.1567	0.15	0.6933	none	1.143	1.461	0.3181	1.461		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	BACH1	pwm	0.1583	0.148	0.6937	none	1.849	2.109	0.2603	2.109		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	EGR2	pbm+pwm	0.148	0.1583	0.6937	none	1.041	1.014	-0.02755	1.041	0.1603	0.03851
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	EPAS1	pwm	0.1547	0.1511	0.6942	none	2.095	2.355	0.2593	2.355		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	VEZF1	pwm	0.1547	0.1511	0.6942	none	1.063	1.383	0.3193	1.383		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ARNT	pwm	0.1568	0.1487	0.6946	none	1.996	2.224	0.2286	2.224		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TEAD3	pwm	0.1487	0.1568	0.6946	none	2.43	2.402	-0.02758	2.43		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CLOCK	pwm	0.1467	0.158	0.6953	none	2.345	2.174	-0.1716	2.345		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF5	pwm	0.1606	0.144	0.6954	none	2.066	2.426	0.36	2.426		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SOX6	pwm	0.1605	0.144	0.6954	none	1.808	2.356	0.548	2.356		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ATOH1	pwm	0.1489	0.1555	0.6956	none	1.529	1.935	0.4067	1.935		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MGA	pwm	0.1555	0.1489	0.6956	none	2.415	2.199	-0.2158	2.415		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF770	pwm	0.1489	0.1555	0.6956	none	1.531	1.592	0.06137	1.592		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PBX3	pwm	0.1604	0.1439	0.6958	none	2.091	2.412	0.3208	2.412		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF9	pwm	0.1571	0.1469	0.696	none	1.036	1.336	0.3008	1.336		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFE2	pwm	0.1469	0.1571	0.696	none	2.384	2.083	-0.3014	2.384		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ATF7	pwm	0.1467	0.1569	0.6964	none	1.805	2.069	0.2639	2.069		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HLF	pwm	0.1467	0.1569	0.6964	none	2.363	2.115	-0.2481	2.363		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	IKZF3	pwm	0.1467	0.1569	0.6964	none	1.806	1.486	-0.3192	1.806		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MEF2D	pwm	0.1467	0.1569	0.6964	none	2.171	2.035	-0.1361	2.171		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PRDM1	pwm	0.1467	0.1569	0.6964	none	1.831	1.814	-0.01721	1.831		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB44	pwm	0.1467	0.1569	0.6964	none	2.023	1.962	-0.06127	2.023		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF664	pwm	0.1467	0.1569	0.6964	none	2.254	1.897	-0.3565	2.254		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB7A	pwm	0.1422	0.1607	0.6971	none	1.117	0.7136	-0.4033	1.117		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HES1	pwm	0.1422	0.1607	0.6971	none	1.473	1.743	0.2704	1.743		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HNF4A	pbm+pwm	0.1607	0.1422	0.6971	none	0.7699	1.381	0.6112	1.381	0.1024	0.2222
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	STAT3	pwm	0.1492	0.1536	0.6971	none	1.13	1.125	-0.004595	1.13		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TCF4	pwm	0.1492	0.1536	0.6971	none	1.224	1.253	0.02853	1.253		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB17	pwm	0.1492	0.1536	0.6971	none	1.235	1.228	-0.00701	1.235		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF585B	pwm	0.1492	0.1536	0.6971	none	2.339	2.296	-0.04261	2.339		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ARID1A	pwm	0.1469	0.1557	0.6974	none	1.75	1.783	0.03315	1.783		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	BCL6B	pbm+pwm	0.1469	0.1557	0.6974	none	1.837	1.584	-0.2533	1.837	0.2222	0.1298
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GRHL2	pwm	0.1469	0.1557	0.6974	none	2.057	1.81	-0.2476	2.057		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	IRF2	pwm	0.1469	0.1557	0.6974	none	1.711	1.411	-0.3003	1.711		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NR1H3	pwm	0.1557	0.1469	0.6974	none	1.171	2.106	0.9345	2.106		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RUNX3	pwm	0.1469	0.1557	0.6974	none	1.171	1.28	0.1082	1.28		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SMAD3	pbm+pwm	0.1469	0.1557	0.6974	none	1.454	2.33	0.8763	2.33	0.1309	0.2422
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	AR	pwm	0.1491	0.1535	0.6975	none	2.337	2.097	-0.2403	2.337		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	KLF8	pwm	0.1535	0.1491	0.6975	none	1.525	1.985	0.4606	1.985		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MAF	pwm	0.1491	0.1535	0.6975	none	2.326	2.501	0.1757	2.501		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NRF1	pwm	0.1491	0.1535	0.6975	none	1.337	1.217	-0.12	1.337		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PPARG	pwm	0.1491	0.1535	0.6975	none	1.994	1.571	-0.423	1.994		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RFX5	pwm	0.1491	0.1535	0.6975	none	1.87	1.953	0.08277	1.953		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SP1	pwm	0.1491	0.1535	0.6975	none	1.874	2.015	0.1412	2.015		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TEAD4	pwm	0.1535	0.1491	0.6975	none	2.13	2.178	0.04863	2.178		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZFP64	pwm	0.1535	0.1491	0.6975	none	1.719	1.705	-0.01452	1.719		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZFP91	pwm	0.1491	0.1535	0.6975	none	1.402	1.51	0.1079	1.51		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	JUN	pbm+pwm	0.1442	0.1582	0.6975	none	1.783	1.804	0.0217	1.804	0.161	0.1644
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ETV5	pbm+pwm	0.1413	0.1609	0.6978	none	2.378	1.956	-0.4219	2.378	0.1124	0.1301
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SMAD2	pwm	0.1608	0.1413	0.6979	none	1.145	1.363	0.218	1.363		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZEB1	pwm	0.1413	0.1608	0.6979	none	0.8991	0.942	0.04285	0.942		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	BHLHE40	pwm	0.1444	0.1574	0.6983	none	2.127	1.701	-0.4263	2.127		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GABPA	pbm+pwm	0.1444	0.1574	0.6983	none	1.595	1.397	-0.1985	1.595	0.2253	0.07117
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	YBX1	pwm	0.1444	0.1574	0.6983	none	1.776	1.118	-0.6573	1.776		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ERG	pbm+pwm	0.1444	0.1574	0.6983	none	1.778	1.556	-0.2227	1.778	0.1326	0.1296
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOSL1	pwm	0.1473	0.1538	0.699	none	2.075	2.101	0.02578	2.101		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FOSL2	pwm	0.1473	0.1538	0.699	none	1.714	1.745	0.03129	1.745		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HIF3A	pwm	0.1473	0.1538	0.699	none	1.955	2.108	0.1535	2.108		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFIA	pwm	0.1538	0.1473	0.699	none	2.302	2.27	-0.03108	2.302		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFIL3	pwm	0.1473	0.1538	0.699	none	1.876	1.793	-0.08292	1.876		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SP2	pwm	0.1538	0.1473	0.699	none	1.48	1.795	0.3157	1.795		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SPI1	pwm	0.1473	0.1538	0.699	none	2.291	2.347	0.05553	2.347		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF143	pwm	0.1473	0.1538	0.699	none	1.711	1.744	0.03221	1.744		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF76	pwm	0.1473	0.1538	0.699	none	2.134	1.908	-0.2264	2.134		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RBPJ	pwm	0.1473	0.1538	0.699	none	1.484	1.538	0.05435	1.538		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NEUROD1	pwm	0.1561	0.1446	0.6993	none	1.732	1.165	-0.5663	1.732		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	OTX2	pbm+pwm	0.1446	0.1561	0.6993	none	1.718	1.593	-0.1247	1.718	0.2133	0.1147
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ERF	pwm	0.1416	0.1587	0.6997	none	1.866	1.522	-0.3434	1.866		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	E2F1	pwm	0.1496	0.1505	0.6999	none	1.372	1.431	0.05847	1.431		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	E2F6	pwm	0.1505	0.1496	0.6999	none	1.74	1.926	0.1857	1.926		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	E2F8	pwm	0.1496	0.1505	0.6999	none	1.866	1.789	-0.077	1.866		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MEF2B	pwm	0.1505	0.1496	0.6999	none	1.748	1.54	-0.2081	1.748		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFIB	pwm	0.1505	0.1496	0.6999	none	1.89	1.838	-0.05199	1.89		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NR3C1	pwm	0.1505	0.1496	0.6999	none	1.795	1.499	-0.2963	1.795		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	STAT1	pwm	0.1496	0.1505	0.6999	none	1.525	1.387	-0.1377	1.525		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF10	pwm	0.1496	0.1505	0.6999	none	2.025	1.994	-0.03117	2.025		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF768	pwm	0.1496	0.1505	0.6999	none	2.219	2.247	0.02872	2.247		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ETV1	pbm+pwm	0.1418	0.1578	0.7004	none	2.083	1.606	-0.477	2.083	0.07587	0.1058
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HIF1A	pwm	0.1497	0.1497	0.7006	none	1.813	2.068	0.2551	2.068		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ISL1	pwm	0.1497	0.1497	0.7006	none	1.929	2.121	0.1917	2.121		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NFYC	pwm	0.1497	0.1497	0.7006	none	2.13	2.275	0.1452	2.275		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB6	pwm	0.1497	0.1497	0.7006	none	1.341	1.436	0.095	1.436		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF18	pwm	0.1497	0.1497	0.7006	none	1.25	1.538	0.2882	1.538		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF394	pwm	0.1497	0.1497	0.7006	none	1.095	1.143	0.04855	1.143		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZSCAN21	pwm	0.1497	0.1497	0.7006	none	1.354	1.335	-0.01949	1.354		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ELF1	pwm	0.1447	0.154	0.7013	none	1.334	1.28	-0.05432	1.334		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	PRDM6	pwm	0.1486	0.1499	0.7015	none	1.747	1.913	0.1663	1.913		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	AHR	pwm	0.1479	0.15	0.7021	none	1.892	1.839	-0.05374	1.892		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MYBL2	pwm	0.1479	0.15	0.7021	none	1.686	1.662	-0.02444	1.686		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SCRT1	pwm	0.1479	0.15	0.7021	none	1.327	1.352	0.02527	1.352		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TFAP4	pwm	0.1479	0.15	0.7021	none	1.084	1.018	-0.06599	1.084		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HAND2	pwm	0.1479	0.15	0.7021	none	1.622	1.745	0.1224	1.745		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MZF1	pwm	0.1479	0.15	0.7021	none	1.808	1.746	-0.0621	1.808		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	NR2F6	pwm	0.15	0.1479	0.7021	none	2.713	2.79	0.07755	2.79		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SP7	pwm	0.15	0.1479	0.7021	none	1.913	2.095	0.1816	2.095		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TFAP2A	pwm	0.1479	0.15	0.7021	none	1.083	1.12	0.03675	1.12		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	RFX1	pbm+pwm	0.1498	0.1477	0.7025	none	1.421	1.779	0.3575	1.779	0.2705	0.1527
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	USF2	pwm	0.1477	0.1498	0.7025	none	1.768	1.83	0.06197	1.83		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	YY1	pwm	0.1477	0.1498	0.7025	none	2.049	1.928	-0.1204	2.049		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF692	pwm	0.1565	0.1406	0.7029	none	0.7536	1.128	0.3745	1.128		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	REST	pwm	0.1555	0.141	0.7034	none	1.719	2.201	0.4818	2.201		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	FLI1	pbm+pwm	0.147	0.1491	0.7039	none	2.031	1.754	-0.2767	2.031	0.1236	0.1379
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZFP69B	pwm	0.147	0.1491	0.7039	none	1.846	1.545	-0.301	1.846		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF574	pwm	0.147	0.1491	0.7039	none	1.186	1.065	-0.1214	1.186		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	SCRT2	pwm	0.1445	0.1503	0.7052	none	1.406	1.406	0	1.406		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF146	pwm	0.1445	0.1502	0.7053	none	1.468	1.477	0.00981	1.477		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF184	pwm	0.1473	0.1473	0.7054	none	1.877	1.949	0.07186	1.949		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ASCL1	pwm	0.1451	0.1494	0.7055	none	0.9703	0.9442	-0.02615	0.9703		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ATF1	pbm+pwm	0.1682	0.126	0.7058	none	1.509	2.248	0.7399	2.248	0.2186	0.272
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	HEY1	pwm	0.1442	0.15	0.7058	none	1.295	1.28	-0.01455	1.295		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF189	pwm	0.1495	0.1447	0.7058	none	1.115	1.422	0.3071	1.422		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF2	pwm	0.1494	0.1446	0.706	none	1.087	1.414	0.3268	1.414		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF121	pwm	0.147	0.147	0.706	none	1.406	1.311	-0.09471	1.406		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZBTB48	pwm	0.1371	0.1557	0.7073	none	2.5	2.093	-0.4063	2.5		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	DUX4	pwm	0.1437	0.1485	0.7079	none	1.762	1.762	0	1.762		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ATF4	pwm	0.1444	0.1466	0.709	none	1.963	2.231	0.2673	2.231		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	CEBPB	pbm+pwm	0.1302	0.1598	0.7099	none	2.51	2.41	-0.0997	2.51	0.261	0.2715
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	JUND	pbm+pwm	0.1598	0.1302	0.7099	none	1.207	2.012	0.8052	2.012	0.08813	0.1978
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GMEB1	pbm+pwm	0.1411	0.1489	0.71	none	1.898	2.01	0.1127	2.01	0.03793	0.1148
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ELF4	pbm+pwm	0.1415	0.1482	0.7103	none	1.944	1.971	0.02678	1.971	0.2156	0.07758
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	TFE3	pwm	0.1415	0.1482	0.7103	none	1.883	1.864	-0.01847	1.883		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	GLIS1	pwm	0.1435	0.1462	0.7104	none	1.054	1.013	-0.04129	1.054		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	MXI1	pwm	0.1418	0.1438	0.7144	none	1.212	1.407	0.1946	1.407		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZIC2	pbm+pwm	0.1409	0.1439	0.7152	none	1.329	1.06	-0.2689	1.329	0.1798	0.2479
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ZNF577	pwm	0.1409	0.1439	0.7152	none	1.696	1.705	0.008625	1.705		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	ATF3	pwm	0.1401	0.139	0.7209	none	2.144	2.382	0.2381	2.382		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	USF1	pwm	0.1364	0.1421	0.7215	none	1.625	1.625	0	1.625		
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	EGR1	pbm+pwm	0.1366	0.1405	0.7229	none	1.258	1.218	-0.04001	1.258	0.2072	0.153
+rs1421085	chr16	53800954	T	C	T	C	risk_vs_other	ok	False	THRB	pwm	0.1411	0.1264	0.7325	none	1.942	2.82	0.8778	2.82		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MAFK	pbm+pwm	0.7154	0.02616	0.2585	gained	2.688	4.206	1.519	4.206	0.3005	0.4912
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXM1	pbm+pwm	0.6175	0.07671	0.3058	gained	3.897	4.573	0.6761	4.573	0.1824	0.22
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MAFG	pwm	0.5077	0.06367	0.4287	gained	2.882	4.15	1.268	4.15		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MAF	pwm	0.4738	0.06208	0.4641	none	2.399	3.919	1.52	3.919		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZSCAN4	pbm+pwm	0.3028	0.1801	0.517	none	3.904	4.059	0.1545	4.059	0.1833	0.2305
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXA2	pbm+pwm	0.3475	0.1138	0.5387	none	3.548	3.981	0.4328	3.981	0.4507	0.4614
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXA1	pwm	0.3159	0.1067	0.5774	none	3.558	3.987	0.4293	3.987		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXP1	pwm	0.2714	0.1301	0.5984	none	3.663	3.913	0.2507	3.913		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GATA6	pbm+pwm	0.2885	0.1067	0.6048	none	1.393	1.834	0.4405	1.834	0.3662	0.46
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TFAP2C	pwm	0.1729	0.2167	0.6104	none	0.7363	0.6155	-0.1208	0.7363		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GATA3	pbm+pwm	0.2924	0.09389	0.6137	none	1.886	2.008	0.1213	2.008	0.321	0.4529
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PATZ1	pwm	0.1674	0.2181	0.6145	none	0.6666	0.6076	-0.05896	0.6666		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF444	pwm	0.1549	0.2179	0.6272	none	0.7842	0.8158	0.0316	0.8158		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB17	pwm	0.1801	0.191	0.6288	none	0.9435	1.074	0.1306	1.074		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	POU2F1	pbm+pwm	0.2377	0.1333	0.629	none	1.998	2.187	0.1883	2.187	0.4131	0.4521
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KMT2A	pwm	0.1779	0.1916	0.6305	none	0.7729	0.6028	-0.1701	0.7729		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	OTX2	pbm+pwm	0.1458	0.2207	0.6336	none	2.082	2.146	0.06336	2.146	0.4414	0.3772
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF146	pwm	0.1418	0.2246	0.6336	none	3.226	3.125	-0.1016	3.226		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	USF1	pwm	0.1483	0.2156	0.6361	none	0.6455	0.9931	0.3477	0.9931		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SRF	pbm+pwm	0.1407	0.2228	0.6365	none	2.858	2.152	-0.706	2.858	0.2169	0.2297
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TFAP2A	pwm	0.1726	0.1892	0.6382	none	0.7104	0.5709	-0.1395	0.7104		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF24	pwm	0.1726	0.1892	0.6382	none	0.9695	1.34	0.3704	1.34		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TCF7	pbm+pwm	0.2338	0.1275	0.6387	none	1.694	2.638	0.944	2.638	0.1816	0.1965
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	LEF1	pbm+pwm	0.2328	0.127	0.6402	none	1.762	2.656	0.8936	2.656	0.2213	0.1851
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CREB1	pbm+pwm	0.1799	0.1799	0.6403	none	0.8865	0.9583	0.07176	0.9583	0.1295	0.1936
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF407	pwm	0.1793	0.1793	0.6414	none	0.9065	0.7122	-0.1943	0.9065		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TCF3	pbm+pwm	0.1766	0.1816	0.6417	none	1.145	1.118	-0.027	1.145	0.2268	0.2188
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ELF3	pbm+pwm	0.2277	0.1293	0.6431	none	1.855	2.729	0.8742	2.729	0.2793	0.2329
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SP3	pwm	0.1798	0.177	0.6432	none	0.9226	0.8874	-0.03517	0.9226		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HEY1	pwm	0.1752	0.1802	0.6446	none	0.8532	0.6865	-0.1667	0.8532		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MXI1	pwm	0.1535	0.2014	0.6451	none	0.7725	0.7657	-0.006804	0.7725		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ESRRA	pbm+pwm	0.2119	0.1427	0.6454	none	1.26	0.8673	-0.3928	1.26	0.101	0.07794
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NRF1	pwm	0.1654	0.1885	0.6461	none	1.27	1.279	0.009465	1.279		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	VDR	pwm	0.1558	0.196	0.6482	none	0.9563	1.05	0.09406	1.05		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ATF2	pwm	0.1636	0.1866	0.6498	none	0.9695	1.262	0.2928	1.262		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GLIS2	pbm+pwm	0.1734	0.1761	0.6504	none	0.9797	0.8506	-0.1291	0.9797	0.212	0.1663
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	BCL6B	pbm+pwm	0.1871	0.1614	0.6515	none	1.487	1.578	0.09093	1.578	0.1669	0.1175
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CTCFL	pwm	0.1767	0.1709	0.6524	none	1.093	0.6739	-0.4188	1.093		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CEBPB	pbm+pwm	0.196	0.1513	0.6528	none	1.67	1.445	-0.2248	1.67	0.2605	0.3025
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PHOX2B	pbm+pwm	0.2194	0.1276	0.653	none	2.347	2.45	0.1033	2.45	0.3413	0.4138
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HNF4A	pbm+pwm	0.1964	0.1494	0.6542	none	1.438	1.215	-0.2233	1.438	0.1188	0.02415
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF574	pwm	0.1649	0.1806	0.6546	none	0.9076	0.956	0.04845	0.956		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	BCL6	pbm+pwm	0.1736	0.1705	0.6559	none	1.22	1.353	0.133	1.353	0.3149	0.2261
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF10	pwm	0.1778	0.1654	0.6568	none	0.9727	1.273	0.3001	1.273		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF623	pwm	0.1654	0.1778	0.6568	none	1.162	1.144	-0.01769	1.162		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	XBP1	pbm+pwm	0.1429	0.1992	0.658	none	1.101	1.941	0.8396	1.941	0.2568	0.0979
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF1	pbm+pwm	0.1955	0.146	0.6584	none	1.334	1.114	-0.22	1.334	0.1592	0.2155
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TFE3	pwm	0.1955	0.146	0.6584	none	0.79	1.337	0.5469	1.337		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	EBF3	pwm	0.1645	0.177	0.6585	none	0.9872	1.107	0.1195	1.107		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GABPA	pbm+pwm	0.1951	0.1457	0.6592	none	1.654	2.082	0.428	2.082	0.2566	0.1425
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CTCF	pwm	0.165	0.1747	0.6602	none	1.053	1.027	-0.02554	1.053		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MNT	pwm	0.144	0.1955	0.6605	none	0.6317	0.6364	0.004736	0.6364		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF121	pwm	0.1872	0.1522	0.6606	none	1.297	0.9933	-0.3041	1.297		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	IKZF2	pwm	0.1787	0.1605	0.6607	none	1.138	1.476	0.3375	1.476		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TBP	pbm+pwm	0.1957	0.1431	0.6613	none	1.781	1.601	-0.1805	1.781	0.2764	0.2996
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RBPJ	pwm	0.174	0.1644	0.6616	none	1.135	1.032	-0.1036	1.135		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	WT1	pbm+pwm	0.174	0.1644	0.6616	none	1.08	0.9824	-0.09771	1.08	0.2206	0.2144
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MYB	pbm+pwm	0.1866	0.1517	0.6617	none	1.69	1.426	-0.2638	1.69	0.2421	0.2335
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZSCAN5C	pwm	0.2094	0.1282	0.6624	none	1.601	2.445	0.8441	2.445		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	EBF1	pwm	0.1571	0.1803	0.6625	none	0.9584	0.9709	0.01253	0.9709		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF316	pwm	0.1735	0.1639	0.6627	none	1.105	1.087	-0.01758	1.105		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ETV1	pbm+pwm	0.2089	0.128	0.6631	none	1.543	1.93	0.3869	1.93	0.2377	0.1283
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ATF7	pwm	0.1603	0.1764	0.6633	none	0.8801	1.352	0.4717	1.352		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TCF12	pwm	0.1603	0.1764	0.6633	none	0.9467	0.99	0.0433	0.99		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF8	pwm	0.1634	0.1731	0.6635	none	1.099	0.8828	-0.216	1.099		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MYC	pwm	0.1495	0.1865	0.664	none	0.8127	0.8386	0.02596	0.8386		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB12	pbm+pwm	0.1788	0.1568	0.6644	none	1.441	1.426	-0.01537	1.441	0.1528	0.09052
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SP7	pwm	0.2135	0.1221	0.6644	none	1.983	2.902	0.9196	2.902		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF11	pbm+pwm	0.1739	0.1616	0.6644	none	1.117	1.151	0.03382	1.151	0.2061	0.3228
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	EGR2	pbm+pwm	0.1762	0.1587	0.6651	none	1.488	1.532	0.04412	1.532	0.09137	0.06744
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF143	pwm	0.1784	0.1564	0.6652	none	2.552	2.895	0.3434	2.895		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HLF	pwm	0.1735	0.1613	0.6652	none	1.237	1.225	-0.01238	1.237		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF282	pwm	0.164	0.1705	0.6655	none	1.064	1.141	0.07737	1.141		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	JUND	pbm+pwm	0.187	0.1471	0.6658	none	1.189	1.932	0.743	1.932	0.1279	0.08862
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZIC2	pbm+pwm	0.187	0.1471	0.6658	none	1.744	1.685	-0.05907	1.744	0.1367	0.1525
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ATF1	pbm+pwm	0.1737	0.1604	0.6659	none	3.266	3.079	-0.1866	3.266	0.2068	0.193
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	IKZF1	pwm	0.2074	0.1262	0.6664	none	1.673	2.556	0.8829	2.556		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXA3	pwm	0.1945	0.1391	0.6664	none	3.683	4.035	0.3514	4.035		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SCRT2	pwm	0.1568	0.1766	0.6666	none	1.083	1.165	0.08143	1.165		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	IKZF3	pwm	0.194	0.1388	0.6672	none	1.461	2.118	0.6567	2.118		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ELF4	pbm+pwm	0.1937	0.1388	0.6674	none	1.754	2.599	0.8445	2.599	0.1982	0.1663
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MAZ	pwm	0.1524	0.1801	0.6675	none	0.9056	0.8515	-0.05419	0.9056		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NKX2-1	pwm	0.1613	0.1705	0.6683	none	0.7779	1.087	0.309	1.087		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ETV5	pbm+pwm	0.1965	0.135	0.6685	none	1.412	2.023	0.6107	2.023	0.2009	0.1164
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	BACH1	pwm	0.2082	0.1227	0.6691	none	2.191	2.927	0.736	2.927		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	DUX4	pwm	0.1927	0.1381	0.6691	none	1.414	2.111	0.6968	2.111		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB44	pwm	0.1928	0.1378	0.6694	none	2.011	2.546	0.5355	2.546		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF2	pwm	0.1928	0.1378	0.6694	none	1.021	1.706	0.6851	1.706		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFIL3	pwm	0.1587	0.1719	0.6694	none	1.151	1.247	0.0954	1.247		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	VEZF1	pwm	0.1587	0.1719	0.6694	none	0.8373	0.7574	-0.07987	0.8373		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ETS1	pbm+pwm	0.1982	0.1319	0.6699	none	1.712	1.962	0.2499	1.962	0.1685	0.0929
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PAX8	pwm	0.1847	0.1453	0.6701	none	1.623	1.3	-0.3229	1.623		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SP5	pwm	0.1453	0.1847	0.6701	none	0.9695	0.8908	-0.07868	0.9695		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HES1	pwm	0.1715	0.1583	0.6702	none	1.327	0.7831	-0.5442	1.327		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MYOD1	pwm	0.1583	0.1715	0.6702	none	0.9682	1.347	0.3784	1.347		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF18	pwm	0.1715	0.1583	0.6702	none	1.251	1.424	0.1733	1.424		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NR2C1	pwm	0.1785	0.1511	0.6704	none	1.112	1.105	-0.007132	1.112		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FLI1	pbm+pwm	0.1852	0.1426	0.6721	none	1.532	2.051	0.5186	2.051	0.2419	0.0957
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TBX3	pwm	0.1588	0.169	0.6722	none	1.059	1.06	0.001065	1.06		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB7A	pwm	0.169	0.1588	0.6722	none	2.032	1.96	-0.07295	2.032		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HOXB13	pbm+pwm	0.1786	0.149	0.6724	none	1.935	2.03	0.09502	2.03	0.2781	0.3186
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PAX2	pwm	0.1754	0.1521	0.6725	none	1.547	1.472	-0.07517	1.547		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SNAI2	pbm+pwm	0.1552	0.1721	0.6727	none	1.001	1.001	0	1.001	0.2001	0.2866
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CEBPA	pbm+pwm	0.1755	0.1513	0.6732	none	1.526	1.487	-0.0385	1.526	0.1793	0.08154
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RUNX1	pwm	0.1633	0.1633	0.6734	none	1.935	1.935	0	1.935		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SOX5	pbm+pwm	0.1633	0.1633	0.6734	none	2.206	1.702	-0.5043	2.206	0.3245	0.2402
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MITF	pwm	0.1751	0.151	0.6739	none	1.254	1.564	0.3095	1.564		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ERF	pwm	0.1971	0.1285	0.6744	none	1.939	2.714	0.7744	2.714		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SP2	pwm	0.1684	0.1567	0.6749	none	1.227	0.7622	-0.4652	1.227		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	REST	pwm	0.1973	0.1278	0.675	none	1.745	2.552	0.8076	2.552		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZFP69B	pwm	0.1787	0.1463	0.675	none	1.34	1.599	0.2592	1.599		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ERG	pbm+pwm	0.196	0.1287	0.6753	none	1.929	2.269	0.3401	2.269	0.2749	0.165
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ARID1A	pwm	0.1932	0.1311	0.6757	none	1.143	1.815	0.6719	1.815		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	EPAS1	pwm	0.1634	0.1607	0.6759	none	1.617	1.429	-0.1882	1.617		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZFX	pwm	0.1633	0.1607	0.6759	none	1.3	0.9162	-0.3838	1.3		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB20	pwm	0.1635	0.1599	0.6766	none	1.712	1.547	-0.1657	1.712		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ELF1	pwm	0.1842	0.1391	0.6767	none	1.684	2.169	0.4851	2.169		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFE2	pwm	0.1842	0.1391	0.6767	none	1.722	2.489	0.7669	2.489		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZEB1	pwm	0.1387	0.1843	0.677	none	0.7737	1.009	0.2352	1.009		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFKB1	pwm	0.1746	0.1484	0.677	none	1.758	1.128	-0.6298	1.758		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NR2F1	pwm	0.1746	0.1484	0.677	none	1.222	0.948	-0.2741	1.222		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB40	pwm	0.1746	0.1484	0.677	none	1.409	1.618	0.2085	1.618		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB33	pwm	0.172	0.1506	0.6774	none	1.371	1.312	-0.05817	1.371		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF148	pwm	0.1506	0.172	0.6774	none	0.9113	0.9356	0.02434	0.9356		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF585B	pwm	0.172	0.1506	0.6774	none	1.694	1.309	-0.385	1.694		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZEB2	pwm	0.159	0.1627	0.6783	none	1.009	1.449	0.4391	1.449		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TWIST1	pwm	0.1626	0.159	0.6783	none	1.418	1.496	0.07711	1.496		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZFP64	pwm	0.1783	0.1429	0.6788	none	2.044	2.225	0.1815	2.225		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TCF4	pwm	0.1724	0.1488	0.6788	none	1.178	1.178	0	1.178		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NR2C2	pwm	0.1621	0.1585	0.6793	none	1.122	1.138	0.01575	1.138		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB6	pwm	0.1621	0.1585	0.6793	none	1.862	1.764	-0.09826	1.862		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RELB	pwm	0.1718	0.1483	0.6798	none	1.866	1.515	-0.3507	1.866		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TBX21	pwm	0.1718	0.1483	0.6798	none	1.578	1.81	0.2322	1.81		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	BHLHE40	pwm	0.1745	0.1456	0.6799	none	1.547	1.419	-0.1275	1.547		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CLOCK	pwm	0.1745	0.1456	0.6799	none	1.119	0.9297	-0.1893	1.119		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ESR2	pwm	0.1745	0.1456	0.6799	none	1.644	1.596	-0.04748	1.644		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NR1H3	pwm	0.1573	0.1624	0.6803	none	1.166	1.348	0.182	1.348		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RELA	pwm	0.1573	0.1624	0.6803	none	2.136	1.506	-0.6298	2.136		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MGA	pwm	0.169	0.1506	0.6804	none	1.886	1.515	-0.3716	1.886		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MYCN	pwm	0.1506	0.169	0.6804	none	0.9693	0.9342	-0.03503	0.9693		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SOX13	pbm+pwm	0.169	0.1506	0.6804	none	1.72	1.648	-0.07134	1.72	0.2991	0.2275
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB48	pwm	0.1506	0.169	0.6804	none	1.362	1.189	-0.1738	1.362		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF10	pwm	0.169	0.1506	0.6804	none	2.186	2.515	0.3286	2.515		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF692	pwm	0.169	0.1506	0.6804	none	1.43	1.152	-0.2772	1.43		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MZF1	pwm	0.16	0.159	0.6811	none	1.687	1.687	0	1.687		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF384	pwm	0.16	0.159	0.6811	none	1.738	1.787	0.0484	1.787		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PRDM1	pwm	0.1723	0.146	0.6817	none	1.075	1.064	-0.01078	1.075		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZSCAN21	pwm	0.1723	0.146	0.6817	none	1.989	2.345	0.3566	2.345		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FEZF1	pwm	0.1628	0.1554	0.6818	none	2.172	2.461	0.2892	2.461		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF184	pwm	0.1628	0.1554	0.6819	none	2.886	3.13	0.2443	3.13		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SIX4	pbm+pwm	0.1693	0.1488	0.6819	none	1.743	1.775	0.03214	1.775	0.2783	0.2135
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PGR	pwm	0.1751	0.143	0.682	none	1.315	1.647	0.332	1.647		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	IRF5	pbm+pwm	0.172	0.1457	0.6823	none	1.929	1.927	-0.002036	1.929	0.2448	0.184
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF9	pwm	0.1624	0.1551	0.6825	none	1.312	1.015	-0.2973	1.312		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MEF2D	pwm	0.1747	0.1427	0.6826	none	1.967	2.164	0.197	2.164		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	E4F1	pwm	0.1717	0.1455	0.6828	none	1.899	1.883	-0.01555	1.899		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFYC	pwm	0.1717	0.1455	0.6828	none	1.949	1.885	-0.06407	1.949		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SMAD2	pwm	0.1455	0.1717	0.6828	none	2.862	2.504	-0.3572	2.862		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF394	pwm	0.1687	0.1482	0.683	none	1.471	1.357	-0.1137	1.471		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ESR1	pwm	0.1744	0.1425	0.6831	none	1.965	1.913	-0.05211	1.965		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SCRT1	pwm	0.1767	0.1397	0.6835	none	1.283	1.755	0.4722	1.755		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NEUROD1	pwm	0.1524	0.1634	0.6842	none	1.345	1.365	0.02069	1.365		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GATA2	pwm	0.1834	0.1311	0.6855	none	1.631	2.179	0.5479	2.179		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	AHR	pwm	0.1413	0.173	0.6857	none	0.8834	0.9362	0.05278	0.9362		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RXRA	pbm+pwm	0.173	0.1413	0.6857	none	1.389	1.301	-0.08763	1.389	0.09204	0.16
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TEAD4	pwm	0.173	0.1413	0.6857	none	1.74	1.755	0.01427	1.755		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	YBX1	pwm	0.1413	0.173	0.6857	none	0.8753	1.007	0.1319	1.007		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ATOH1	pwm	0.1629	0.151	0.686	none	1.313	1.244	-0.06873	1.313		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KMT2B	pwm	0.1629	0.151	0.686	none	1.335	1.091	-0.244	1.335		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF664	pwm	0.1831	0.1309	0.686	none	1.706	2.586	0.8803	2.586		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	IRF2	pwm	0.1575	0.156	0.6865	none	1.34	1.195	-0.1451	1.34		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ISL1	pwm	0.156	0.1575	0.6865	none	2.186	1.821	-0.3653	2.186		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HIC1	pbm+pwm	0.1306	0.1828	0.6867	none	2.172	1.201	-0.9711	2.172	0.2451	0.1409
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	EGR1	pbm+pwm	0.1706	0.1426	0.6868	none	1.434	1.482	0.04804	1.482	0.1392	0.05649
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TCF21	pwm	0.1587	0.1539	0.6874	none	1.404	1.469	0.06445	1.469		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF5	pwm	0.1633	0.1492	0.6875	none	1.662	1.382	-0.2802	1.662		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SOX6	pwm	0.1678	0.1447	0.6875	none	1.941	1.752	-0.1891	1.941		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PPARG	pwm	0.1708	0.1417	0.6875	none	1.987	1.631	-0.3555	1.987		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PRDM4	pwm	0.1708	0.1417	0.6875	none	1.459	1.723	0.2636	1.723		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	KLF17	pwm	0.1735	0.1389	0.6876	none	1.896	1.702	-0.1933	1.896		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PRDM6	pwm	0.1541	0.1578	0.6881	none	2.548	2.755	0.207	2.755		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZFP91	pwm	0.1541	0.1578	0.6881	none	1.34	1.178	-0.1622	1.34		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF577	pwm	0.1541	0.1578	0.6881	none	1.208	1.247	0.03836	1.247		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF660	pwm	0.1541	0.1578	0.6881	none	2.319	2.079	-0.2396	2.319		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SATB1	pwm	0.1832	0.1283	0.6885	none	1.75	2.299	0.5494	2.299		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF768	pwm	0.1616	0.1498	0.6886	none	1.861	2.185	0.3238	2.185		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF382	pwm	0.1615	0.1498	0.6886	none	2.549	2.847	0.2982	2.847		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GATA4	pwm	0.1729	0.1384	0.6888	none	1.64	2.065	0.4251	2.065		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF34	pwm	0.1729	0.1384	0.6888	none	1.799	2.239	0.44	2.239		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NR3C1	pwm	0.1675	0.1425	0.69	none	1.436	1.473	0.03691	1.473		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF76	pwm	0.1764	0.1335	0.6901	none	1.944	2.199	0.2549	2.199		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MEF2B	pwm	0.148	0.1619	0.6901	none	2.697	2.317	-0.3805	2.697		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PRDM9	pwm	0.1619	0.148	0.6901	none	2.154	2.439	0.2849	2.439		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	E2F1	pwm	0.1584	0.1511	0.6905	none	2.02	1.112	-0.9079	2.02		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOSL2	pwm	0.1707	0.1387	0.6906	none	1.179	1.936	0.7562	1.936		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	JUN	pbm+pwm	0.1689	0.1401	0.691	none	1.014	1.529	0.5145	1.529	0.2198	0.1013
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	E2F6	pwm	0.1475	0.1613	0.6912	none	2.145	1.427	-0.7179	2.145		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SMAD5	pwm	0.1475	0.1613	0.6912	none	2.348	1.931	-0.4167	2.348		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF189	pwm	0.1715	0.1369	0.6917	none	1.583	1.845	0.2625	1.845		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CREM	pwm	0.1541	0.1541	0.6918	none	1.898	2.095	0.1976	2.095		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	STAT3	pwm	0.1541	0.1541	0.6918	none	2.453	2.161	-0.2917	2.453		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF341	pwm	0.1694	0.1377	0.6929	none	1.177	1.559	0.3824	1.559		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TEAD3	pwm	0.1665	0.1405	0.693	none	1.653	1.734	0.08037	1.734		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF449	pwm	0.1665	0.1405	0.693	none	1.235	1.885	0.6495	1.885		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ARNT	pwm	0.1618	0.1451	0.6931	none	1.618	1.474	-0.1433	1.618		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HIF1A	pwm	0.1618	0.1451	0.6931	none	1.524	1.651	0.1266	1.651		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	STAT1	pwm	0.1618	0.1451	0.6931	none	1.945	1.716	-0.2287	1.945		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TP63	pwm	0.1618	0.1451	0.6931	none	1.771	1.709	-0.06203	1.771		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TP53	pwm	0.1617	0.1451	0.6931	none	1.823	1.486	-0.3364	1.823		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOSL1	pwm	0.1692	0.1376	0.6932	none	1.086	1.791	0.7051	1.791		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFIB	pwm	0.1663	0.1404	0.6934	none	1.917	2.042	0.125	2.042		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXO1	pwm	0.1372	0.1693	0.6935	none	3.257	3.206	-0.05082	3.257		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	JUNB	pwm	0.1583	0.148	0.6937	none	1.323	2.204	0.8807	2.204		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFIC	pwm	0.1667	0.138	0.6953	none	1.695	1.974	0.279	1.974		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GATA1	pwm	0.1699	0.134	0.6961	none	1.713	2.152	0.4392	2.152		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF770	pwm	0.1569	0.1467	0.6964	none	1.462	1.361	-0.1009	1.462		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GRHL2	pwm	0.1607	0.1422	0.6971	none	1.782	1.687	-0.09544	1.782		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFATC3	pwm	0.1582	0.1442	0.6975	none	2.029	1.338	-0.6916	2.029		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFIA	pwm	0.1609	0.1413	0.6978	none	1.872	2.182	0.3105	2.182		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SPI1	pwm	0.1608	0.1413	0.6979	none	1.508	1.333	-0.1744	1.508		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ETV6	pbm+pwm	0.1574	0.1444	0.6983	none	1.506	1.895	0.3885	1.895	0.235	0.08026
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB2	pwm	0.1312	0.1704	0.6983	none	2.456	1.444	-1.012	2.456		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF335	pwm	0.1577	0.1427	0.6996	none	1.761	1.825	0.06415	1.825		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HIF3A	pwm	0.1587	0.1416	0.6997	none	1.363	1.563	0.2003	1.563		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	USF2	pwm	0.1587	0.1416	0.6997	none	1.561	1.492	-0.06841	1.561		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	E2F8	pwm	0.1336	0.1663	0.7001	none	2.336	1.463	-0.8728	2.336		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOXK2	pwm	0.1447	0.154	0.7013	none	2.363	2.334	-0.02804	2.363		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZSCAN29	pwm	0.1603	0.138	0.7017	none	1.808	1.911	0.1035	1.911		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PBX3	pwm	0.1408	0.1553	0.7039	none	2.244	1.365	-0.8795	2.244		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MIXL1	pwm	0.1678	0.1257	0.7065	none	2.121	2.647	0.5267	2.647		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZNF534	pwm	0.1566	0.1366	0.7068	none	1.957	1.641	-0.3154	1.957		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ZBTB26	pwm	0.1557	0.1371	0.7073	none	1.805	1.805	0	1.805		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SMAD4	pwm	0.1473	0.1439	0.7088	none	2.472	2.189	-0.283	2.472		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CDX2	pbm+pwm	0.1703	0.1205	0.7092	none	2.088	2.171	0.08293	2.171	0.3489	0.4136
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RARA	pbm+pwm	0.1703	0.1205	0.7092	none	1.824	1.567	-0.2567	1.824	0.07483	0.06506
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TFAP4	pwm	0.1603	0.1279	0.7118	none	1.622	2.474	0.8515	2.474		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ASCL1	pwm	0.1435	0.1435	0.713	none	1.418	1.569	0.1513	1.569		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	YY1	pwm	0.1484	0.1378	0.7137	none	1.598	1.368	-0.2298	1.598		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PKNOX1	pbm+pwm	0.146	0.1403	0.7138	none	2.117	1.279	-0.8384	2.117	0.09668	0.1517
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SREBF2	pwm	0.1576	0.125	0.7175	none	1.356	2.279	0.9234	2.279		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MYBL2	pwm	0.1575	0.125	0.7175	none	1.858	1.366	-0.4914	1.858		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TAL1	pwm	0.163	0.1192	0.7179	none	1.539	2.749	1.21	2.749		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MEIS2	pwm	0.1544	0.1253	0.7203	none	1.557	2.437	0.8798	2.437		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	OSR2	pbm+pwm	0.1532	0.1263	0.7205	none	1.845	2.183	0.3377	2.183	0.2332	0.182
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RFX1	pbm+pwm	0.1559	0.1217	0.7224	none	2.29	2.625	0.3352	2.625	0.1589	0.2524
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GLIS1	pwm	0.1483	0.1269	0.7248	none	1.838	1.899	0.06153	1.899		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	GMEB1	pbm+pwm	0.1457	0.1273	0.727	none	1.614	1.507	-0.1071	1.614	0.2045	0.04807
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CEBPG	pbm+pwm	0.1471	0.1258	0.7271	none	1.295	1.69	0.3949	1.69	0.2006	0.06003
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	OLIG2	pwm	0.1471	0.1258	0.7271	none	1.589	1.674	0.08484	1.674		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RUNX2	pwm	0.1331	0.1371	0.7298	none	2.812	3.259	0.4474	3.259		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	FOS	pwm	0.1399	0.1299	0.7302	none	1.357	2.159	0.8021	2.159		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	MAX	pbm+pwm	0.1427	0.1262	0.7311	none	1.13	1.282	0.1521	1.282	0.2094	0.2603
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	AR	pwm	0.1373	0.1299	0.7328	none	2.768	3.047	0.2785	3.047		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ATF4	pwm	0.1495	0.1157	0.7348	none	1.194	1.805	0.6116	1.805		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SP1	pwm	0.1388	0.1262	0.7349	none	1.104	1.02	-0.08377	1.104		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PBX1	pbm+pwm	0.1453	0.1192	0.7354	none	1.594	1.905	0.3103	1.905	0.1182	0.2549
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	IRF4	pbm+pwm	0.1435	0.1197	0.7368	none	1.798	1.795	-0.0025	1.798	0.2357	0.1666
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RFX5	pwm	0.1436	0.1195	0.737	none	2.328	1.938	-0.3895	2.328		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TBX5	pwm	0.1415	0.1208	0.7377	none	1.479	1.936	0.4567	1.936		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	PBX2	pwm	0.1458	0.1162	0.738	none	1.942	1.79	-0.1525	1.942		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HAND2	pwm	0.1411	0.1209	0.738	none	1.622	2.23	0.6087	2.23		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RUNX3	pwm	0.1355	0.1257	0.7387	none	3.122	3.383	0.2612	3.383		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SIX2	pbm+pwm	0.1395	0.1211	0.7394	none	1.568	1.559	-0.009235	1.568	0.2267	0.2139
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SOX2	pwm	0.1396	0.1203	0.7401	none	2.41	2.038	-0.3718	2.41		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	SMAD3	pbm+pwm	0.1386	0.121	0.7404	none	2.347	2.275	-0.07181	2.347	0.1273	0.06897
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	RXRB	pwm	0.135	0.1196	0.7454	none	1.427	1.604	0.1775	1.604		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	HINFP	pwm	0.1351	0.1193	0.7456	none	1.418	1.452	0.03387	1.452		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	TEAD1	pwm	0.1351	0.1193	0.7456	none	1.73	1.894	0.1641	1.894		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	CUX1	pbm+pwm	0.1351	0.1193	0.7456	none	1.895	2.566	0.6708	2.566	0.3867	0.3408
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	THRB	pwm	0.1351	0.1163	0.7486	none	2.187	2.393	0.206	2.393		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NANOG	pwm	0.1413	0.1099	0.7489	none	2.166	2.824	0.658	2.824		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ONECUT2	pwm	0.1255	0.1216	0.7528	none	2.502	2.749	0.247	2.749		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NR2F6	pwm	0.1265	0.1204	0.7531	none	1.388	1.315	-0.07257	1.388		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	ATF3	pwm	0.1251	0.12	0.7548	none	1.274	2.14	0.8657	2.14		
+rs4784227	chr16	52599188	C	T	C	T	risk_vs_other	ok	False	NFATC2	pbm+pwm	0.1282	0.1097	0.7621	none	2.007	1.475	-0.5326	2.007	0.2352	0.178
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	LEF1	pbm+pwm	0.7939	0.02673	0.1793	gained	4.021	5.262	1.241	5.262	0.427	0.4648
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TCF7	pbm+pwm	0.6193	0.07396	0.3067	gained	3.992	4.99	0.9979	4.99	0.3967	0.3713
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PRDM1	pwm	0.08478	0.5579	0.3574	lost	4.112	3.295	-0.8171	4.112		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ESRRA	pbm+pwm	0.08314	0.4871	0.4297	none	3.106	2.363	-0.7426	3.106	0.4368	0.2986
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF623	pwm	0.4034	0.1022	0.4943	none	3.001	3.724	0.7232	3.724		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SOX2	pwm	0.3279	0.1021	0.5701	none	3.309	4.339	1.029	4.339		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NANOG	pwm	0.3058	0.1231	0.5711	none	3.518	4.56	1.042	4.56		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HIC1	pbm+pwm	0.3332	0.09467	0.5722	none	1.537	2.697	1.16	2.697	0.05154	0.3337
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PBX3	pwm	0.1247	0.266	0.6093	none	3.547	2.375	-1.172	3.547		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF335	pwm	0.2829	0.1047	0.6124	none	1.888	3.038	1.15	3.038		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PBX1	pbm+pwm	0.1305	0.2562	0.6133	none	3.531	2.244	-1.287	3.531	0.2463	0.2864
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RARA	pbm+pwm	0.1651	0.2187	0.6162	none	3.34	2.977	-0.363	3.34	0.314	0.1913
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TBX5	pwm	0.2516	0.1279	0.6205	none	3.674	4.238	0.5635	4.238		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZSCAN21	pwm	0.2568	0.1075	0.6357	none	1.854	2.909	1.055	2.909		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF189	pwm	0.2454	0.1162	0.6385	none	2.624	3.211	0.5866	3.211		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	IRF4	pbm+pwm	0.1427	0.2119	0.6454	none	2.96	3.424	0.4638	3.424	0.4446	0.2935
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PKNOX1	pbm+pwm	0.1709	0.1767	0.6524	none	3.329	2.482	-0.8468	3.329	0.3528	0.2019
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF768	pwm	0.1441	0.1995	0.6564	none	3.358	3.034	-0.3236	3.358		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PBX2	pwm	0.1536	0.1877	0.6587	none	3.555	2.402	-1.153	3.555		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PPARG	pwm	0.218	0.1228	0.6592	none	2.622	3.168	0.5457	3.168		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	AR	pwm	0.2089	0.128	0.6631	none	2.84	3.643	0.8031	3.643		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RBPJ	pwm	0.1975	0.1348	0.6677	none	2.85	3.135	0.2848	3.135		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SMAD3	pbm+pwm	0.2082	0.1227	0.6691	none	3.051	3.386	0.3351	3.386	0.1276	0.2156
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RXRA	pbm+pwm	0.1931	0.1377	0.6691	none	2.038	2.575	0.5374	2.575	0.3076	0.3108
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	JUND	pbm+pwm	0.1342	0.1929	0.6729	none	2.767	1.597	-1.17	2.767	0.2795	0.09784
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PRDM6	pwm	0.196	0.1287	0.6753	none	2.699	3.053	0.3543	3.053		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RELB	pwm	0.1391	0.1842	0.6767	none	3.085	2.314	-0.771	3.085		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	STAT1	pwm	0.1484	0.1746	0.677	none	3.054	2.244	-0.8105	3.054		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB48	pwm	0.1488	0.1724	0.6788	none	2.898	2.075	-0.8227	2.898		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZSCAN5C	pwm	0.1401	0.1782	0.6817	none	2.993	2.315	-0.6777	2.993		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SPI1	pwm	0.2104	0.1076	0.6819	none	2.111	3.175	1.064	3.175		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ATF4	pwm	0.1673	0.147	0.6856	none	3.237	3.216	-0.02048	3.237		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF2	pwm	0.1926	0.1204	0.687	none	1.933	2.621	0.6885	2.621		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SCRT2	pwm	0.1708	0.1417	0.6875	none	0.8586	0.9092	0.05057	0.9092		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NR2F1	pwm	0.1904	0.1218	0.6878	none	2.22	1.303	-0.9172	2.22		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB12	pbm+pwm	0.1904	0.1218	0.6878	none	0.935	1.262	0.3269	1.262	0.05585	0.177
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HNF4A	pbm+pwm	0.1384	0.1729	0.6888	none	2.699	2.309	-0.39	2.699	0.2651	0.2583
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NR2C2	pwm	0.1729	0.1384	0.6888	none	2.601	1.549	-1.053	2.601		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TFE3	pwm	0.1689	0.1401	0.691	none	1.367	0.8637	-0.5038	1.367		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	USF1	pwm	0.1689	0.1401	0.691	none	1.408	0.9859	-0.4224	1.408		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ESR2	pwm	0.1541	0.1541	0.6918	none	3.01	2.177	-0.8333	3.01		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF282	pwm	0.1816	0.1263	0.6922	none	1.178	1.817	0.6387	1.817		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PAX8	pwm	0.1741	0.1336	0.6924	none	1.359	0.9208	-0.4381	1.359		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	IKZF1	pwm	0.1882	0.1192	0.6926	none	1.349	2.239	0.89	2.239		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXP1	pwm	0.1692	0.1376	0.6932	none	1.082	1.003	-0.07875	1.082		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF9	pwm	0.1692	0.1376	0.6932	none	1.023	1.094	0.07106	1.094		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SP1	pwm	0.1692	0.1376	0.6932	none	0.8387	1.302	0.463	1.302		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXO1	pwm	0.1693	0.1372	0.6935	none	1.118	1.165	0.04687	1.165		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	IKZF2	pwm	0.1744	0.1305	0.695	none	1.081	1.639	0.5584	1.639		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	BCL6	pbm+pwm	0.1667	0.138	0.6953	none	1.425	1.183	-0.2418	1.425	0.3298	0.1877
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MITF	pwm	0.1667	0.138	0.6953	none	1.58	1.029	-0.5507	1.58		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SCRT1	pwm	0.1667	0.138	0.6953	none	0.9923	0.957	-0.03532	0.9923		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF121	pwm	0.1668	0.1376	0.6956	none	1.462	1.309	-0.1535	1.462		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	THRB	pwm	0.1604	0.1439	0.6958	none	3.915	3.869	-0.04614	3.915		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXK2	pwm	0.1665	0.1374	0.696	none	1.27	1.094	-0.1764	1.27		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFIA	pwm	0.1882	0.1157	0.696	none	2.104	2.842	0.7374	2.842		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ATF7	pwm	0.1699	0.134	0.6961	none	1.449	0.8744	-0.5749	1.449		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	E2F6	pwm	0.1699	0.134	0.6961	none	1.084	1.176	0.09183	1.176		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SMAD4	pwm	0.1699	0.134	0.6961	none	2.674	2.724	0.05004	2.724		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF148	pwm	0.1758	0.1281	0.6961	none	1.036	1.402	0.3664	1.402		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ESR1	pwm	0.1569	0.1467	0.6964	none	2.69	1.925	-0.7648	2.69		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PGR	pwm	0.1813	0.1222	0.6965	none	1.441	2.444	1.003	2.444		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF384	pwm	0.1759	0.1274	0.6967	none	1.908	2.527	0.6195	2.527		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TCF21	pwm	0.1657	0.1371	0.6972	none	0.7721	0.9422	0.1701	0.9422		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NR2C1	pwm	0.1609	0.1413	0.6978	none	2.661	1.629	-1.032	2.661		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZEB2	pwm	0.1609	0.1413	0.6978	none	1.255	1.409	0.1542	1.409		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CLOCK	pwm	0.1688	0.1332	0.698	none	1.165	1.032	-0.1328	1.165		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ATF2	pwm	0.1731	0.1285	0.6984	none	1.489	0.8726	-0.6167	1.489		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FEZF1	pwm	0.1802	0.1212	0.6986	none	1.598	2.29	0.6921	2.29		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB17	pwm	0.1747	0.1265	0.6987	none	1.045	1.693	0.6479	1.693		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF664	pwm	0.1473	0.1538	0.699	none	2.791	1.941	-0.8507	2.791		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZFX	pwm	0.1745	0.1263	0.6992	none	1.152	2.007	0.8553	2.007		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GATA1	pwm	0.1739	0.1267	0.6995	none	2.471	2.764	0.2924	2.764		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZSCAN4	pbm+pwm	0.1739	0.1267	0.6995	none	1.989	1.993	0.004256	1.993	0.1453	0.3518
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PRDM9	pwm	0.1664	0.1336	0.7	none	1.731	1.365	-0.366	1.731		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GLIS2	pbm+pwm	0.1663	0.1336	0.7001	none	0.9041	0.967	0.06294	0.967	0.1978	0.2128
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KMT2B	pwm	0.1663	0.1336	0.7001	none	1.153	1.153	0	1.153		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SRF	pbm+pwm	0.1798	0.1199	0.7003	none	1.496	2.076	0.58	2.076	0.2234	0.1897
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	VEZF1	pwm	0.1798	0.1199	0.7003	none	1.554	2.281	0.7265	2.281		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MIXL1	pwm	0.172	0.1277	0.7004	none	1.674	1.47	-0.2036	1.674		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SMAD2	pwm	0.166	0.1333	0.7006	none	2.563	2.5	-0.06312	2.563		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MXI1	pwm	0.1717	0.1275	0.7008	none	1.08	0.8484	-0.2312	1.08		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SMAD5	pwm	0.1717	0.1275	0.7008	none	1.452	1.697	0.2448	1.697		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF8	pwm	0.1728	0.1258	0.7014	none	1.368	1.864	0.496	1.864		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MAZ	pwm	0.1718	0.1267	0.7014	none	1.186	1.73	0.5435	1.73		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PATZ1	pwm	0.1718	0.1267	0.7014	none	2.187	2.408	0.2209	2.408		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RXRB	pwm	0.1718	0.1267	0.7014	none	2.033	1.291	-0.7428	2.033		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	E2F8	pwm	0.1652	0.1327	0.7021	none	1.418	1.328	-0.09064	1.418		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GRHL2	pwm	0.1698	0.128	0.7022	none	1.097	1.486	0.389	1.486		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	EBF1	pwm	0.1568	0.1409	0.7023	none	2.397	1.746	-0.651	2.397		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CTCF	pwm	0.1532	0.144	0.7027	none	2.491	2.138	-0.3534	2.491		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ERF	pwm	0.1654	0.1318	0.7028	none	1.953	2.366	0.4125	2.366		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MGA	pwm	0.1654	0.1318	0.7028	none	1.613	1.665	0.05188	1.665		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MEIS2	pwm	0.171	0.1261	0.7029	none	1.992	2.405	0.4125	2.405		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF444	pwm	0.171	0.1261	0.7029	none	0.9675	1.418	0.4507	1.418		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CREM	pwm	0.1704	0.1257	0.7039	none	2.423	1.461	-0.962	2.423		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF11	pbm+pwm	0.1704	0.1257	0.7039	none	0.9441	1.368	0.4235	1.368	0.1236	-0.01901
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SIX4	pbm+pwm	0.1704	0.1257	0.7039	none	1.247	1.123	-0.1247	1.247	0.1621	0.04712
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SOX13	pbm+pwm	0.1704	0.1257	0.7039	none	2.039	2.416	0.3771	2.416	0.2374	0.1644
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SP2	pwm	0.1704	0.1257	0.7039	none	1.356	1.743	0.3874	1.743		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ATF1	pbm+pwm	0.1381	0.1578	0.7041	none	2.452	1.437	-1.015	2.452	0.2896	0.2058
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TWIST1	pwm	0.1578	0.1381	0.7041	none	2.523	2.509	-0.01355	2.523		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MYBL2	pwm	0.1687	0.1272	0.7041	none	1.712	1.637	-0.07436	1.712		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF24	pwm	0.1658	0.1299	0.7043	none	1.764	1.688	-0.07668	1.764		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF660	pwm	0.1658	0.1299	0.7044	none	1.605	1.491	-0.1132	1.605		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZFP91	pwm	0.1737	0.1218	0.7045	none	1.961	2.485	0.5244	2.485		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZSCAN29	pwm	0.1607	0.1342	0.7051	none	1.564	1.158	-0.4059	1.564		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	OTX2	pbm+pwm	0.1681	0.1267	0.7052	none	1.286	1.223	-0.06334	1.286	0.1191	0.01427
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TEAD3	pwm	0.1681	0.1267	0.7052	none	1.581	1.85	0.2693	1.85		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	E2F1	pwm	0.1652	0.1294	0.7054	none	1.004	1.836	0.8325	1.836		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB7A	pwm	0.1652	0.1294	0.7054	none	1.632	1.56	-0.072	1.632		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFATC3	pwm	0.1571	0.1374	0.7055	none	2.649	2.579	-0.06986	2.649		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GATA3	pbm+pwm	0.1682	0.126	0.7058	none	0.9959	1.664	0.6679	1.664	0.1714	0.1486
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GATA4	pwm	0.1682	0.126	0.7058	none	1.461	2.029	0.5687	2.029		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	JUN	pbm+pwm	0.1682	0.126	0.7058	none	2.349	1.492	-0.8568	2.349	0.2496	0.07709
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	YBX1	pwm	0.1682	0.126	0.7058	none	2.277	2.518	0.2409	2.518		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF184	pwm	0.1682	0.126	0.7058	none	1.886	2.382	0.4961	2.382		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	IRF2	pwm	0.15	0.1442	0.7058	none	2.446	2.211	-0.2351	2.446		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NKX2-1	pwm	0.1735	0.1205	0.7061	none	2.069	2.65	0.5813	2.65		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	IKZF3	pwm	0.1678	0.1257	0.7065	none	1.579	2.183	0.6045	2.183		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MAX	pbm+pwm	0.1678	0.1257	0.7065	none	1.867	1.947	0.08015	1.947	0.1294	0.1466
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MEF2B	pwm	0.1599	0.1336	0.7066	none	1.367	1.442	0.07591	1.442		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RFX5	pwm	0.1599	0.1336	0.7066	none	2.514	2.267	-0.2472	2.514		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TBX21	pwm	0.1599	0.1336	0.7066	none	1.397	1.41	0.01245	1.41		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF146	pwm	0.1599	0.1336	0.7066	none	2.054	1.949	-0.1049	2.054		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF534	pwm	0.1599	0.1336	0.7066	none	1.68	1.721	0.04149	1.721		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF585B	pwm	0.1565	0.1369	0.7066	none	2.308	1.885	-0.4231	2.308		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF341	pwm	0.1711	0.1222	0.7067	none	1.94	2.42	0.4802	2.42		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF770	pwm	0.1711	0.1222	0.7067	none	1.491	2.093	0.6024	2.093		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ARID1A	pwm	0.1656	0.1271	0.7073	none	1.314	1.784	0.4708	1.784		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GATA2	pwm	0.1656	0.1271	0.7073	none	2.438	2.655	0.2176	2.655		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HES1	pwm	0.1656	0.1271	0.7073	none	1.398	1.674	0.2761	1.674		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	JUNB	pwm	0.1656	0.1271	0.7073	none	2.315	1.384	-0.9308	2.315		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MZF1	pwm	0.1656	0.1271	0.7073	none	1.212	1.858	0.6456	1.858		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NR3C1	pwm	0.1656	0.1271	0.7073	none	1.28	1.709	0.4289	1.709		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	XBP1	pbm+pwm	0.1656	0.1271	0.7073	none	1.851	1.39	-0.4612	1.851	0.1893	0.1573
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF407	pwm	0.1656	0.1271	0.7073	none	1.631	2.152	0.5206	2.152		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	EBF3	pwm	0.1557	0.1371	0.7073	none	2.325	1.789	-0.5359	2.325		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HOXB13	pbm+pwm	0.1557	0.1371	0.7073	none	1.416	1.009	-0.4079	1.416	0.2235	0.1873
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXA3	pwm	0.1706	0.1219	0.7074	none	1.795	1.266	-0.5294	1.795		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NR1H3	pwm	0.1593	0.1331	0.7076	none	2.547	1.881	-0.6658	2.547		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TCF4	pwm	0.1593	0.1331	0.7076	none	2.284	1.879	-0.405	2.284		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TP53	pwm	0.1593	0.1331	0.7076	none	1.488	1.485	-0.003189	1.488		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF382	pwm	0.1593	0.1331	0.7076	none	1.625	1.763	0.1382	1.763		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HINFP	pwm	0.1593	0.1331	0.7076	none	2.325	2.405	0.08091	2.405		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HLF	pwm	0.1593	0.1331	0.7076	none	1.829	1.7	-0.1296	1.829		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	IRF5	pbm+pwm	0.1331	0.1593	0.7076	none	2.403	1.84	-0.5634	2.403	0.3696	0.228
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF5	pwm	0.1593	0.1331	0.7076	none	1.127	1.46	0.3331	1.46		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZFP69B	pwm	0.1593	0.1331	0.7076	none	2.097	1.707	-0.3904	2.097		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF692	pwm	0.1593	0.1331	0.7076	none	0.9153	1.152	0.237	1.152		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CDX2	pbm+pwm	0.1658	0.1264	0.7079	none	1.576	1.818	0.2412	1.818	0.1852	0.1061
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZFP64	pwm	0.1658	0.1264	0.7079	none	1.76	2.159	0.3994	2.159		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOS	pwm	0.1708	0.1211	0.7081	none	2.433	2.123	-0.3107	2.433		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXA1	pwm	0.1595	0.1322	0.7083	none	1.635	1.093	-0.5418	1.635		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ARNT	pwm	0.1594	0.1322	0.7084	none	1.783	1.856	0.07366	1.856		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MYOD1	pwm	0.1594	0.1322	0.7084	none	1.851	1.823	-0.02751	1.851		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF577	pwm	0.1594	0.1322	0.7084	none	1.303	1.384	0.08101	1.384		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	AHR	pwm	0.1654	0.1261	0.7086	none	1.628	1.961	0.3328	1.961		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF10	pwm	0.1654	0.1261	0.7086	none	0.9679	1.235	0.267	1.235		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SP7	pwm	0.1654	0.1261	0.7086	none	1.721	2.233	0.512	2.233		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF76	pwm	0.1654	0.1261	0.7086	none	1.605	2.376	0.7711	2.376		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KMT2A	pwm	0.1651	0.1258	0.7091	none	0.6653	1.016	0.3512	1.016		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXA2	pbm+pwm	0.1703	0.1205	0.7092	none	1.578	1.335	-0.243	1.578	0.1168	0.1423
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GABPA	pbm+pwm	0.1685	0.1223	0.7093	none	1.589	1.717	0.1278	1.717	0.144	0.1776
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SNAI2	pbm+pwm	0.1685	0.1223	0.7093	none	1.029	1.536	0.5064	1.536	0.2363	0.1384
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MAF	pwm	0.1571	0.1334	0.7094	none	2.46	2.442	-0.01837	2.46		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PAX2	pwm	0.1571	0.1334	0.7094	none	0.9785	1.065	0.08633	1.065		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	STAT3	pwm	0.1571	0.1334	0.7094	none	2.336	2.159	-0.1768	2.336		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF143	pwm	0.1571	0.1334	0.7094	none	2.262	2.107	-0.1548	2.262		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TBP	pbm+pwm	0.1682	0.122	0.7098	none	1.665	2.189	0.5245	2.189	0.1943	0.2412
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ATOH1	pwm	0.1598	0.1303	0.7099	none	2.095	2.133	0.03831	2.133		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF18	pwm	0.1598	0.1303	0.7099	none	1.531	1.462	-0.06921	1.531		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	BACH1	pwm	0.1525	0.1376	0.7099	none	2.517	1.645	-0.8723	2.517		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF316	pwm	0.1525	0.1376	0.7099	none	2.445	1.994	-0.4502	2.445		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ELF1	pwm	0.1598	0.1302	0.7099	none	1.627	1.56	-0.06726	1.627		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFIC	pwm	0.1598	0.1302	0.7099	none	1.478	2.202	0.7233	2.202		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFIL3	pwm	0.1598	0.1302	0.7099	none	1.484	1.498	0.01397	1.498		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	OLIG2	pwm	0.1598	0.1302	0.7099	none	1.588	1.702	0.1141	1.702		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TEAD4	pwm	0.1598	0.1302	0.7099	none	1.754	1.912	0.1583	1.912		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB40	pwm	0.1598	0.1302	0.7099	none	1.905	1.355	-0.5495	1.905		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF449	pwm	0.1598	0.1302	0.7099	none	1.407	1.534	0.1264	1.534		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MNT	pwm	0.1598	0.1302	0.71	none	1.076	1.248	0.1718	1.248		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SOX6	pwm	0.1598	0.1302	0.71	none	1.865	2.112	0.2475	2.112		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FLI1	pbm+pwm	0.168	0.1219	0.7101	none	2.313	2.383	0.07028	2.383	0.05347	0.1589
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFIB	pwm	0.168	0.1219	0.7101	none	1.596	2.332	0.7365	2.332		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF34	pwm	0.1563	0.1336	0.7102	none	1.957	1.627	-0.3306	1.957		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MAFG	pwm	0.1559	0.1332	0.7109	none	2.206	1.988	-0.218	2.206		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RELA	pwm	0.1559	0.1332	0.7109	none	2.155	1.69	-0.4652	2.155		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TFAP2A	pwm	0.1559	0.1332	0.7109	none	1.404	1.576	0.1724	1.576		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB44	pwm	0.1559	0.1332	0.7109	none	1.906	1.854	-0.05187	1.906		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CREB1	pbm+pwm	0.1561	0.1324	0.7116	none	2.153	1.361	-0.7919	2.153	0.2227	0.1039
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SATB1	pwm	0.1577	0.1306	0.7117	none	2.224	1.993	-0.2309	2.224		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	BHLHE40	pwm	0.1577	0.1306	0.7118	none	2.493	2.464	-0.02853	2.493		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HIF3A	pwm	0.1577	0.1306	0.7118	none	1.497	1.657	0.16	1.657		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HEY1	pwm	0.1603	0.1279	0.7118	none	1.314	1.281	-0.03228	1.314		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RUNX2	pwm	0.1603	0.1279	0.7118	none	1.825	1.575	-0.2506	1.825		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TP63	pwm	0.1603	0.1279	0.7118	none	1.843	1.331	-0.5117	1.843		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB20	pwm	0.1603	0.1279	0.7118	none	1.558	1.83	0.2711	1.83		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	POU2F1	pbm+pwm	0.1496	0.138	0.7124	none	2.162	1.464	-0.6977	2.162	0.1146	0.1338
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF394	pwm	0.1573	0.1302	0.7125	none	1.776	1.537	-0.2394	1.776		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	EGR2	pbm+pwm	0.1599	0.1276	0.7125	none	0.8125	0.7998	-0.01271	0.8125	0.003429	0.1448
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ELF3	pbm+pwm	0.1599	0.1276	0.7125	none	2.018	1.549	-0.4694	2.018	0.0885	0.1998
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZIC2	pbm+pwm	0.1599	0.1276	0.7125	none	1.521	1.281	-0.2397	1.521	0.1273	0.1475
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFKB1	pwm	0.1466	0.1409	0.7125	none	2.485	1.819	-0.6667	2.485		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NEUROD1	pwm	0.1598	0.1276	0.7126	none	0.8664	1.016	0.1499	1.016		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SREBF2	pwm	0.1598	0.1276	0.7126	none	1.131	1.326	0.1952	1.326		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB26	pwm	0.1598	0.1276	0.7126	none	2.222	2.208	-0.01399	2.222		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB33	pwm	0.1598	0.1276	0.7126	none	1.462	1.702	0.2397	1.702		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ETV6	pbm+pwm	0.1683	0.119	0.7127	none	1.844	2.195	0.3503	2.195	0.08136	0.2352
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	EGR1	pbm+pwm	0.1564	0.1304	0.7132	none	0.8434	0.8486	0.005222	0.8486	0.08398	0.1455
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TAL1	pwm	0.1564	0.1304	0.7132	none	2.468	2.579	0.1104	2.579		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	E4F1	pwm	0.1564	0.1304	0.7132	none	2.183	2.185	0.001963	2.185		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	EPAS1	pwm	0.1564	0.1304	0.7132	none	1.763	1.841	0.07804	1.841		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ISL1	pwm	0.1564	0.1304	0.7132	none	1.81	1.821	0.01103	1.821		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SP3	pwm	0.1597	0.1266	0.7136	none	0.8773	1.51	0.6331	1.51		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ASCL1	pwm	0.1561	0.1301	0.7137	none	0.8426	0.9246	0.08202	0.9246		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MYC	pwm	0.1561	0.1301	0.7137	none	0.731	0.8604	0.1294	0.8604		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB2	pwm	0.1561	0.1301	0.7137	none	1.964	1.808	-0.1562	1.964		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ETS1	pbm+pwm	0.166	0.1202	0.7139	none	1.546	1.906	0.3599	1.906	0.09399	0.1713
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MEF2D	pwm	0.1595	0.1265	0.714	none	1.133	1.654	0.5208	1.654		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFE2	pwm	0.1595	0.1265	0.714	none	2.129	1.379	-0.7499	2.129		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SP5	pwm	0.1595	0.1265	0.714	none	1.725	2.124	0.3982	2.124		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	WT1	pbm+pwm	0.1595	0.1265	0.714	none	1.312	1.554	0.2418	1.554	0.15	0.1434
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CTCFL	pwm	0.1559	0.13	0.7141	none	2.011	1.887	-0.1241	2.011		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HAND2	pwm	0.1577	0.128	0.7144	none	1.449	1.985	0.5361	1.985		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFYC	pwm	0.1577	0.128	0.7144	none	2.346	2.236	-0.11	2.346		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TEAD1	pwm	0.1577	0.128	0.7144	none	1.632	1.942	0.3101	1.942		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZEB1	pwm	0.1577	0.128	0.7144	none	1.068	1.288	0.2196	1.288		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RFX1	pbm+pwm	0.1661	0.1193	0.7145	none	1.732	1.25	-0.4826	1.732	0.1193	0.1989
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TFAP2C	pwm	0.1575	0.1278	0.7148	none	1.529	1.489	-0.03999	1.529		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	BCL6B	pbm+pwm	0.1574	0.1277	0.7149	none	1.635	1.391	-0.2432	1.635	0.2336	0.1968
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	DUX4	pwm	0.1574	0.1277	0.7149	none	1.697	1.662	-0.03514	1.697		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	HIF1A	pwm	0.1565	0.1278	0.7156	none	1.709	1.876	0.1671	1.876		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TFAP4	pwm	0.1565	0.1278	0.7156	none	1.206	1.206	0	1.206		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ERG	pbm+pwm	0.1635	0.1208	0.7157	none	1.896	1.964	0.06765	1.964	0.1058	0.1904
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SIX2	pbm+pwm	0.1635	0.1208	0.7157	none	1.414	1.755	0.341	1.755	0.09155	0.1037
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ELF4	pbm+pwm	0.1564	0.1277	0.7159	none	1.803	1.898	0.09445	1.898	0.1044	0.23
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	USF2	pwm	0.1564	0.1277	0.7159	none	1.91	2.04	0.1301	2.04		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF574	pwm	0.1564	0.1277	0.7159	none	1.81	1.915	0.1048	1.915		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ETV5	pbm+pwm	0.1635	0.1198	0.7167	none	1.929	2.297	0.3672	2.297	0.0563	0.1707
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MYB	pbm+pwm	0.1635	0.1198	0.7167	none	1.484	1.71	0.2258	1.71	0.07935	0.1198
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TCF12	pwm	0.1635	0.1196	0.7169	none	0.7119	1.108	0.3957	1.108		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	REST	pwm	0.1576	0.125	0.7175	none	1.958	2.274	0.3163	2.274		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GLIS1	pwm	0.1575	0.125	0.7175	none	1.478	1.062	-0.4151	1.478		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MAFK	pbm+pwm	0.1575	0.125	0.7175	none	2.239	1.941	-0.2977	2.239	0.2048	0.2037
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	YY1	pwm	0.1575	0.125	0.7175	none	1.253	1.706	0.4524	1.706		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PHOX2B	pbm+pwm	0.1553	0.126	0.7187	none	1.783	1.41	-0.3726	1.783	0.1145	0.09833
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOXM1	pbm+pwm	0.1554	0.1253	0.7193	none	1.526	1.522	-0.004527	1.526	0.09583	0.1465
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GMEB1	pbm+pwm	0.1554	0.1253	0.7193	none	1.948	1.684	-0.2646	1.948	0.1782	0.109
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	SOX5	pbm+pwm	0.1554	0.1253	0.7193	none	1.671	2.13	0.4593	2.13	0.3008	0.17
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZNF10	pwm	0.1554	0.1253	0.7193	none	1.454	2.024	0.5699	2.024		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RUNX1	pwm	0.1545	0.1261	0.7194	none	1.518	1.532	0.01417	1.532		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	RUNX3	pwm	0.1545	0.1261	0.7194	none	1.845	1.786	-0.05877	1.845		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TBX3	pwm	0.1545	0.1261	0.7194	none	1.458	1.701	0.2429	1.701		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF17	pwm	0.1544	0.1253	0.7203	none	1.219	1.645	0.4257	1.645		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ETV1	pbm+pwm	0.1635	0.1161	0.7203	none	1.792	2.195	0.4039	2.195	0.07385	0.1633
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	VDR	pwm	0.1532	0.1263	0.7205	none	2.18	1.79	-0.3892	2.18		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CUX1	pbm+pwm	0.1468	0.1323	0.7209	none	2.163	1.731	-0.4316	2.163	0.1203	0.1096
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOSL1	pwm	0.1514	0.1266	0.722	none	2.262	1.418	-0.8445	2.262		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	KLF1	pbm+pwm	0.1513	0.1257	0.723	none	0.9134	1.221	0.3075	1.221	0.1803	0.1138
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CEBPA	pbm+pwm	0.1404	0.1362	0.7235	none	1.641	1.674	0.03307	1.674	0.2301	0.06204
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ATF3	pwm	0.1555	0.1202	0.7243	none	2.507	1.45	-1.057	2.507		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	PRDM4	pwm	0.1475	0.127	0.7255	none	1.793	1.95	0.1571	1.95		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	MYCN	pwm	0.1476	0.1263	0.7261	none	0.8655	1.14	0.2743	1.14		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NRF1	pwm	0.1476	0.1263	0.7261	none	0.9332	1.031	0.09744	1.031		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ZBTB6	pwm	0.1457	0.1273	0.727	none	2.236	1.798	-0.4379	2.236		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NR2F6	pwm	0.1327	0.1395	0.7278	none	2.916	1.912	-1.004	2.916		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CEBPG	pbm+pwm	0.1452	0.1268	0.7279	none	2.618	2.623	0.005486	2.623	0.2437	0.05414
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	TCF3	pbm+pwm	0.1536	0.1161	0.7303	none	0.7762	1.054	0.2775	1.054	0.365	0.396
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	CEBPB	pbm+pwm	0.1436	0.1195	0.737	none	1.811	1.883	0.07166	1.883	0.3152	0.2406
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	NFATC2	pbm+pwm	0.1387	0.1204	0.7409	none	2.349	2.12	-0.229	2.349	0.05627	-0.01657
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	GATA6	pbm+pwm	0.1347	0.1193	0.746	none	2.47	2.559	0.08898	2.559	0.1989	0.1289
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	ONECUT2	pwm	0.1436	0.1096	0.7469	none	2.343	1.653	-0.6899	2.343		
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	OSR2	pbm+pwm	0.1355	0.1162	0.7483	none	1.781	1.781	0	1.781	0.09131	0.2084
+rs6983267	chr8	128413305	G	T	T	G	risk_vs_other	ok	False	FOSL2	pwm	0.1259	0.11	0.7641	none	2.253	1.431	-0.8224	2.253		

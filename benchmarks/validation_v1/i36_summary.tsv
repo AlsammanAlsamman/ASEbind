@@ -1,0 +1,10 @@
+set	score	units	spearman	units_direction_test	direction_agree	binomial_p	permutation_p	tf_roles	skipped_variants
+all units	all TFs (sum of P(gain) - P(loss))	179660	0.0101956	29602	0.546044	1.41975e-56		none given: all TFs counted as activators	0
+|score| Q1 (smallest |score|)	all TFs (sum of P(gain) - P(loss))	44915	0.0221984	6774	0.54532	9.12585e-14		none given: all TFs counted as activators	0
+|score| Q2	all TFs (sum of P(gain) - P(loss))	44915	0.0472794	7326	0.533852	7.23465e-09		none given: all TFs counted as activators	0
+|score| Q3	all TFs (sum of P(gain) - P(loss))	44915	-0.0102528	7734	0.540341	1.36178e-12		none given: all TFs counted as activators	0
+|score| Q4 (largest |score|)	all TFs (sum of P(gain) - P(loss))	44915	0.0003176	7768	0.563852	2.0871e-29		none given: all TFs counted as activators	0
+all units	sites with |P(gain) - P(loss)| >= 0.1	179660	0.0139064	29602	0.547294	1.3593e-59		none given: all TFs counted as activators	0
+all units	called sites only	179660	0.0155604	26458	0.540366	2.13881e-39		none given: all TFs counted as activators	0
+permutation null (scores shuffled)	200 permutations		0.000168143				0.00497512	none given: all TFs counted as activators	0
+positive control: lead eQTL allele	sign of the eQTL effect	137276	0.466447	24687	0.84587	0		none given: all TFs counted as activators	0

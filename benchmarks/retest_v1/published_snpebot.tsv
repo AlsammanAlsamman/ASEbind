@@ -1,0 +1,10 @@
+metric	value	source
+evaluate_accuracy	0.8087	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 32
+evaluate_auc	0.8409	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 32
+evaluate_precision	0.7634	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 32
+evaluate_recall	0.6176	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 32
+test_tpr	0.6176190476190476	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 34
+test_fpr	0.09571428571428571	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 34
+test_precision	0.7633902295467923	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 34
+test_accuracy	0.8087301587301587	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 34
+test_fscore	0.6828112661226639	<SNPeBoT clone>/Data_and_Training/CNN_training_SNPeBoT.ipynb cell 34

@@ -1,0 +1,6 @@
+group	n	frac_gained	frac_lost	frac_none	lost_minus_gained
+alt_ancestral	1.9011e+05	0.13841	0.15915	0.70244	0.020741
+ref_ancestral	3.9999e+05	0.11534	0.21993	0.66473	0.10458
+unknown	22766	0.13771	0.28872	0.57357	0.15101
+derived_allele_offset_D					0.041922
+reference_offset_B					0.062663

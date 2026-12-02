@@ -1,0 +1,11 @@
+step	rows
+rows_in	18211
+tf_names_raw	125
+tf_names_normalised	113
+removed_duplicate_snp_tf_label	0
+removed_conflicting_snp_tf	0
+removed_conflicting_identical_features	5
+identical_feature_rows_kept	394
+rows_out	18206
+snps_out	15886
+tfs_out	113
